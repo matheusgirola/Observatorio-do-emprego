@@ -6486,7 +6486,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-05,2210938,Sussuapara,Vale do Rio Guaribas,1
 2025-05,2210953,Tamboril do Piauí,Vale dos Rios Piauí e Itaueira,1
 2025-05,2210979,Tanque do Piauí,Vale do Canindé,1
-2025-05,2211001,Teresina,Entre Rios,1818
+2025-05,2211001,Teresina,Entre Rios,1817
 2025-05,2211100,União,Entre Rios,499
 2025-05,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,21
 2025-05,2211308,Valença do Piauí,Vale do Sambito,10
@@ -7401,7 +7401,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-10,2200459,Alvorada do Gurguéia,Chapada das Mangabeiras,-3
 2025-10,2200509,Amarante,Entre Rios,-28
 2025-10,2200608,Angical do Piauí,Entre Rios,10
-2025-10,2200707,Anísio de Abreu,Serra da Capivara,-2
+2025-10,2200707,Anísio de Abreu,Serra da Capivara,-1
 2025-10,2200806,Antônio Almeida,Tabuleiros do Alto Parnaíba,6
 2025-10,2200905,Aroazes,Vale do Sambito,-2
 2025-10,2200954,Aroeiras do Itaim,Vale do Rio Guaribas,2
@@ -7421,7 +7421,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-10,2201739,Betânia do Piauí,Chapada Vale do Itaim,4
 2025-10,2201770,Boa Hora,Carnaubais,1
 2025-10,2201804,Bocaina,Vale do Rio Guaribas,0
-2025-10,2201903,Bom Jesus,Chapada das Mangabeiras,81
+2025-10,2201903,Bom Jesus,Chapada das Mangabeiras,80
 2025-10,2201919,Bom Princípio do Piauí,Planície Litorânea,0
 2025-10,2201929,Bonfim do Piauí,Serra da Capivara,-1
 2025-10,2201945,Boqueirão do Piauí,Carnaubais,-1
@@ -7437,9 +7437,9 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-10,2202117,Campo Alegre do Fidalgo,Serra da Capivara,2
 2025-10,2202133,Campo Grande do Piauí,Vale do Rio Guaribas,9
 2025-10,2202174,Campo Largo do Piauí,Cocais,2
-2025-10,2202208,Campo Maior,Carnaubais,21
+2025-10,2202208,Campo Maior,Carnaubais,23
 2025-10,2202251,Canavieira,Tabuleiros do Alto Parnaíba,1
-2025-10,2202307,Canto do Buriti,Vale dos Rios Piauí e Itaueira,-88
+2025-10,2202307,Canto do Buriti,Vale dos Rios Piauí e Itaueira,-87
 2025-10,2202406,Capitão de Campos,Carnaubais,-6
 2025-10,2202455,Capitão Gervásio Oliveira,Serra da Capivara,-2
 2025-10,2202505,Caracol,Serra da Capivara,10
@@ -7471,7 +7471,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-10,2203602,Eliseu Martins,Chapada das Mangabeiras,-1
 2025-10,2203701,Esperantina,Cocais,24
 2025-10,2203750,Fartura do Piauí,Serra da Capivara,-1
-2025-10,2203800,Flores do Piauí,Vale dos Rios Piauí e Itaueira,1
+2025-10,2203800,Flores do Piauí,Vale dos Rios Piauí e Itaueira,2
 2025-10,2203859,Floresta do Piauí,Vale do Canindé,1
 2025-10,2203909,Floriano,Vale dos Rios Piauí e Itaueira,58
 2025-10,2204006,Francinópolis,Vale do Sambito,0
@@ -7532,7 +7532,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-10,2206803,Nossa Senhora dos Remédios,Cocais,-3
 2025-10,2206902,Novo Oriente do Piauí,Vale do Sambito,3
 2025-10,2206951,Novo Santo Antônio,Carnaubais,0
-2025-10,2207009,Oeiras,Vale do Canindé,46
+2025-10,2207009,Oeiras,Vale do Canindé,45
 2025-10,2207108,Olho D'Água do Piauí,Entre Rios,0
 2025-10,2207207,Padre Marcos,Chapada Vale do Itaim,-1
 2025-10,2207306,Paes Landim,Vale dos Rios Piauí e Itaueira,0
@@ -7550,11 +7550,11 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-10,2207900,Pedro II,Cocais,30
 2025-10,2207934,Pedro Laurentino,Vale dos Rios Piauí e Itaueira,-3
 2025-10,2207959,Nova Santa Rita,Vale dos Rios Piauí e Itaueira,-1
-2025-10,2208007,Picos,Vale do Rio Guaribas,131
+2025-10,2208007,Picos,Vale do Rio Guaribas,137
 2025-10,2208106,Pimenteiras,Vale do Sambito,7
 2025-10,2208205,Pio IX,Vale do Rio Guaribas,-6
 2025-10,2208304,Piracuruca,Cocais,-16
-2025-10,2208403,Piripiri,Cocais,107
+2025-10,2208403,Piripiri,Cocais,109
 2025-10,2208502,Porto,Cocais,1
 2025-10,2208551,Porto Alegre do Piauí,Tabuleiros do Alto Parnaíba,0
 2025-10,2208601,Prata do Piauí,Vale do Sambito,0
@@ -7564,11 +7564,11 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-10,2208858,Riacho Frio,Chapada das Mangabeiras,2
 2025-10,2208874,Ribeira do Piauí,Vale dos Rios Piauí e Itaueira,-14
 2025-10,2208908,Ribeiro Gonçalves,Tabuleiros do Alto Parnaíba,3
-2025-10,2209005,Rio Grande do Piauí,Vale dos Rios Piauí e Itaueira,4
+2025-10,2209005,Rio Grande do Piauí,Vale dos Rios Piauí e Itaueira,5
 2025-10,2209104,Santa Cruz do Piauí,Vale do Canindé,-2
 2025-10,2209153,Santa Cruz dos Milagres,Vale do Sambito,1
 2025-10,2209203,Santa Filomena,Chapada das Mangabeiras,151
-2025-10,2209302,Santa Luz,Chapada das Mangabeiras,-5
+2025-10,2209302,Santa Luz,Chapada das Mangabeiras,-6
 2025-10,2209351,Santana do Piauí,Vale do Rio Guaribas,0
 2025-10,2209377,Santa Rosa do Piauí,Vale do Canindé,-4
 2025-10,2209401,Santo Antônio de Lisboa,Vale do Rio Guaribas,0
@@ -7606,10 +7606,10 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-10,2210938,Sussuapara,Vale do Rio Guaribas,3
 2025-10,2210953,Tamboril do Piauí,Vale dos Rios Piauí e Itaueira,1
 2025-10,2210979,Tanque do Piauí,Vale do Canindé,0
-2025-10,2211001,Teresina,Entre Rios,1297
+2025-10,2211001,Teresina,Entre Rios,1312
 2025-10,2211100,União,Entre Rios,-46
 2025-10,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,94
-2025-10,2211308,Valença do Piauí,Vale do Sambito,136
+2025-10,2211308,Valença do Piauí,Vale do Sambito,137
 2025-10,2211357,Várzea Branca,Serra da Capivara,-1
 2025-10,2211407,Várzea Grande,Vale do Sambito,-2
 2025-10,2211506,Vera Mendes,Vale do Rio Guaribas,1
@@ -7617,7 +7617,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-10,2211704,Wall Ferraz,Vale do Canindé,1
 2025-11,2200053,Acauã,Chapada Vale do Itaim,2
 2025-11,2200103,Agricolândia,Entre Rios,1
-2025-11,2200202,Água Branca,Entre Rios,-4
+2025-11,2200202,Água Branca,Entre Rios,-3
 2025-11,2200251,Alagoinha do Piauí,Vale do Rio Guaribas,3
 2025-11,2200277,Alegrete do Piauí,Vale do Rio Guaribas,0
 2025-11,2200301,Alto Longá,Entre Rios,-3
@@ -7632,7 +7632,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-11,2201002,Arraial,Vale dos Rios Piauí e Itaueira,1
 2025-11,2201051,Assunção do Piauí,Carnaubais,2
 2025-11,2201101,Avelino Lopes,Chapada das Mangabeiras,-1
-2025-11,2201150,Baixa Grande do Ribeiro,Tabuleiros do Alto Parnaíba,-29
+2025-11,2201150,Baixa Grande do Ribeiro,Tabuleiros do Alto Parnaíba,-30
 2025-11,2201176,Barra D'Alcântara,Vale do Sambito,-8
 2025-11,2201200,Barras,Cocais,9
 2025-11,2201309,Barreiras do Piauí,Chapada das Mangabeiras,-5
@@ -7649,7 +7649,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-11,2201919,Bom Princípio do Piauí,Planície Litorânea,-2
 2025-11,2201929,Bonfim do Piauí,Serra da Capivara,-1
 2025-11,2201945,Boqueirão do Piauí,Carnaubais,-1
-2025-11,2201960,Brasileira,Cocais,1
+2025-11,2201960,Brasileira,Cocais,2
 2025-11,2201988,Brejo do Piauí,Vale dos Rios Piauí e Itaueira,-3
 2025-11,2202000,Buriti dos Lopes,Planície Litorânea,0
 2025-11,2202026,Buriti dos Montes,Carnaubais,-1
@@ -7697,7 +7697,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-11,2203750,Fartura do Piauí,Serra da Capivara,0
 2025-11,2203800,Flores do Piauí,Vale dos Rios Piauí e Itaueira,1
 2025-11,2203859,Floresta do Piauí,Vale do Canindé,0
-2025-11,2203909,Floriano,Vale dos Rios Piauí e Itaueira,130
+2025-11,2203909,Floriano,Vale dos Rios Piauí e Itaueira,131
 2025-11,2204006,Francinópolis,Vale do Sambito,-2
 2025-11,2204105,Francisco Ayres,Vale dos Rios Piauí e Itaueira,-2
 2025-11,2204154,Francisco Macedo,Chapada Vale do Itaim,-1
@@ -7714,7 +7714,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-11,2204907,Isaías Coelho,Vale do Canindé,0
 2025-11,2205003,Itainópolis,Vale do Rio Guaribas,-3
 2025-11,2205102,Itaueira,Vale dos Rios Piauí e Itaueira,-5
-2025-11,2205151,Jacobina do Piauí,Chapada Vale do Itaim,-1
+2025-11,2205151,Jacobina do Piauí,Chapada Vale do Itaim,0
 2025-11,2205201,Jaicós,Chapada Vale do Itaim,4
 2025-11,2205250,Jardim do Mulato,Entre Rios,0
 2025-11,2205276,Jatobá do Piauí,Carnaubais,0
@@ -7733,7 +7733,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-11,2205581,Lagoa do Piauí,Entre Rios,18
 2025-11,2205599,Lagoa do Sítio,Vale do Sambito,-1
 2025-11,2205607,Landri Sales,Tabuleiros do Alto Parnaíba,-4
-2025-11,2205706,Luís Correia,Planície Litorânea,-16
+2025-11,2205706,Luís Correia,Planície Litorânea,-17
 2025-11,2205805,Luzilândia,Cocais,-18
 2025-11,2205854,Madeiro,Cocais,0
 2025-11,2205904,Manoel Emídio,Chapada das Mangabeiras,0
@@ -7764,9 +7764,9 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-11,2207405,Palmeira do Piauí,Chapada das Mangabeiras,10
 2025-11,2207504,Palmeirais,Entre Rios,0
 2025-11,2207553,Paquetá,Vale do Rio Guaribas,0
-2025-11,2207603,Parnaguá,Chapada das Mangabeiras,2
-2025-11,2207702,Parnaíba,Planície Litorânea,16
-2025-11,2207751,Passagem Franca do Piauí,Entre Rios,4
+2025-11,2207603,Parnaguá,Chapada das Mangabeiras,1
+2025-11,2207702,Parnaíba,Planície Litorânea,18
+2025-11,2207751,Passagem Franca do Piauí,Entre Rios,5
 2025-11,2207777,Patos do Piauí,Chapada Vale do Itaim,-2
 2025-11,2207793,Pau D'Arco do Piauí,Entre Rios,1
 2025-11,2207801,Paulistana,Chapada Vale do Itaim,9
@@ -7774,7 +7774,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-11,2207900,Pedro II,Cocais,-3
 2025-11,2207934,Pedro Laurentino,Vale dos Rios Piauí e Itaueira,-3
 2025-11,2207959,Nova Santa Rita,Vale dos Rios Piauí e Itaueira,0
-2025-11,2208007,Picos,Vale do Rio Guaribas,188
+2025-11,2208007,Picos,Vale do Rio Guaribas,189
 2025-11,2208106,Pimenteiras,Vale do Sambito,-6
 2025-11,2208205,Pio IX,Vale do Rio Guaribas,-2
 2025-11,2208304,Piracuruca,Cocais,11
@@ -7795,7 +7795,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-11,2209302,Santa Luz,Chapada das Mangabeiras,-5
 2025-11,2209351,Santana do Piauí,Vale do Rio Guaribas,0
 2025-11,2209377,Santa Rosa do Piauí,Vale do Canindé,-1
-2025-11,2209401,Santo Antônio de Lisboa,Vale do Rio Guaribas,0
+2025-11,2209401,Santo Antônio de Lisboa,Vale do Rio Guaribas,1
 2025-11,2209450,Santo Antônio dos Milagres,Entre Rios,0
 2025-11,2209500,Santo Inácio do Piauí,Vale do Canindé,0
 2025-11,2209559,São Braz do Piauí,Serra da Capivara,1
@@ -7830,8 +7830,8 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-11,2210938,Sussuapara,Vale do Rio Guaribas,-2
 2025-11,2210953,Tamboril do Piauí,Vale dos Rios Piauí e Itaueira,0
 2025-11,2210979,Tanque do Piauí,Vale do Canindé,1
-2025-11,2211001,Teresina,Entre Rios,126
-2025-11,2211100,União,Entre Rios,-1675
+2025-11,2211001,Teresina,Entre Rios,139
+2025-11,2211100,União,Entre Rios,-1674
 2025-11,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,-15
 2025-11,2211308,Valença do Piauí,Vale do Sambito,17
 2025-11,2211357,Várzea Branca,Serra da Capivara,0
@@ -7845,10 +7845,10 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-12,2200251,Alagoinha do Piauí,Vale do Rio Guaribas,1
 2025-12,2200277,Alegrete do Piauí,Vale do Rio Guaribas,0
 2025-12,2200301,Alto Longá,Entre Rios,0
-2025-12,2200400,Altos,Entre Rios,11
+2025-12,2200400,Altos,Entre Rios,12
 2025-12,2200459,Alvorada do Gurguéia,Chapada das Mangabeiras,-5
 2025-12,2200509,Amarante,Entre Rios,-15
-2025-12,2200608,Angical do Piauí,Entre Rios,-14
+2025-12,2200608,Angical do Piauí,Entre Rios,-28
 2025-12,2200707,Anísio de Abreu,Serra da Capivara,-8
 2025-12,2200806,Antônio Almeida,Tabuleiros do Alto Parnaíba,-5
 2025-12,2200905,Aroazes,Vale do Sambito,0
@@ -7885,7 +7885,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-12,2202117,Campo Alegre do Fidalgo,Serra da Capivara,11
 2025-12,2202133,Campo Grande do Piauí,Vale do Rio Guaribas,-19
 2025-12,2202174,Campo Largo do Piauí,Cocais,1
-2025-12,2202208,Campo Maior,Carnaubais,-21
+2025-12,2202208,Campo Maior,Carnaubais,-20
 2025-12,2202251,Canavieira,Tabuleiros do Alto Parnaíba,1
 2025-12,2202307,Canto do Buriti,Vale dos Rios Piauí e Itaueira,-25
 2025-12,2202406,Capitão de Campos,Carnaubais,1
@@ -7906,7 +7906,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-12,2202901,Corrente,Chapada das Mangabeiras,-18
 2025-12,2203008,Cristalândia do Piauí,Chapada das Mangabeiras,1
 2025-12,2203107,Cristino Castro,Chapada das Mangabeiras,-31
-2025-12,2203206,Curimatá,Chapada das Mangabeiras,-4
+2025-12,2203206,Curimatá,Chapada das Mangabeiras,-5
 2025-12,2203230,Currais,Chapada das Mangabeiras,-24
 2025-12,2203255,Curralinhos,Entre Rios,0
 2025-12,2203271,Curral Novo do Piauí,Chapada Vale do Itaim,-2
@@ -7921,7 +7921,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-12,2203750,Fartura do Piauí,Serra da Capivara,1
 2025-12,2203800,Flores do Piauí,Vale dos Rios Piauí e Itaueira,2
 2025-12,2203859,Floresta do Piauí,Vale do Canindé,0
-2025-12,2203909,Floriano,Vale dos Rios Piauí e Itaueira,31
+2025-12,2203909,Floriano,Vale dos Rios Piauí e Itaueira,32
 2025-12,2204006,Francinópolis,Vale do Sambito,0
 2025-12,2204105,Francisco Ayres,Vale dos Rios Piauí e Itaueira,0
 2025-12,2204154,Francisco Macedo,Chapada Vale do Itaim,0
@@ -7929,7 +7929,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-12,2204303,Fronteiras,Vale do Rio Guaribas,-9
 2025-12,2204352,Geminiano,Vale do Rio Guaribas,-4
 2025-12,2204402,Gilbués,Chapada das Mangabeiras,-36
-2025-12,2204501,Guadalupe,Tabuleiros do Alto Parnaíba,12
+2025-12,2204501,Guadalupe,Tabuleiros do Alto Parnaíba,13
 2025-12,2204550,Guaribas,Serra da Capivara,0
 2025-12,2204600,Hugo Napoleão,Entre Rios,-1
 2025-12,2204659,Ilha Grande,Planície Litorânea,-4
@@ -7980,7 +7980,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-12,2206803,Nossa Senhora dos Remédios,Cocais,-1
 2025-12,2206902,Novo Oriente do Piauí,Vale do Sambito,-1
 2025-12,2206951,Novo Santo Antônio,Carnaubais,-2
-2025-12,2207009,Oeiras,Vale do Canindé,-50
+2025-12,2207009,Oeiras,Vale do Canindé,-51
 2025-12,2207108,Olho D'Água do Piauí,Entre Rios,-1
 2025-12,2207207,Padre Marcos,Chapada Vale do Itaim,-1
 2025-12,2207306,Paes Landim,Vale dos Rios Piauí e Itaueira,1
@@ -7989,7 +7989,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-12,2207504,Palmeirais,Entre Rios,-4
 2025-12,2207553,Paquetá,Vale do Rio Guaribas,-1
 2025-12,2207603,Parnaguá,Chapada das Mangabeiras,4
-2025-12,2207702,Parnaíba,Planície Litorânea,29
+2025-12,2207702,Parnaíba,Planície Litorânea,31
 2025-12,2207751,Passagem Franca do Piauí,Entre Rios,25
 2025-12,2207777,Patos do Piauí,Chapada Vale do Itaim,3
 2025-12,2207793,Pau D'Arco do Piauí,Entre Rios,0
@@ -7998,11 +7998,11 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-12,2207900,Pedro II,Cocais,-12
 2025-12,2207934,Pedro Laurentino,Vale dos Rios Piauí e Itaueira,0
 2025-12,2207959,Nova Santa Rita,Vale dos Rios Piauí e Itaueira,0
-2025-12,2208007,Picos,Vale do Rio Guaribas,72
+2025-12,2208007,Picos,Vale do Rio Guaribas,73
 2025-12,2208106,Pimenteiras,Vale do Sambito,-10
 2025-12,2208205,Pio IX,Vale do Rio Guaribas,2
 2025-12,2208304,Piracuruca,Cocais,-19
-2025-12,2208403,Piripiri,Cocais,-13
+2025-12,2208403,Piripiri,Cocais,-14
 2025-12,2208502,Porto,Cocais,-4
 2025-12,2208551,Porto Alegre do Piauí,Tabuleiros do Alto Parnaíba,4
 2025-12,2208601,Prata do Piauí,Vale do Sambito,3
@@ -8033,7 +8033,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-12,2209906,São João da Serra,Carnaubais,-2
 2025-12,2209955,São João da Varjota,Vale do Canindé,2
 2025-12,2209971,São João do Arraial,Cocais,0
-2025-12,2210003,São João do Piauí,Serra da Capivara,2
+2025-12,2210003,São João do Piauí,Serra da Capivara,3
 2025-12,2210052,São José do Divino,Cocais,-4
 2025-12,2210102,São José do Peixe,Vale dos Rios Piauí e Itaueira,-1
 2025-12,2210201,São José do Piauí,Vale do Rio Guaribas,0
@@ -8044,17 +8044,17 @@ competencia,cod_mun,municipio,territorio,saldo
 2025-12,2210391,São Miguel do Fidalgo,Vale dos Rios Piauí e Itaueira,1
 2025-12,2210409,São Miguel do Tapuio,Carnaubais,0
 2025-12,2210508,São Pedro do Piauí,Entre Rios,-10
-2025-12,2210607,São Raimundo Nonato,Serra da Capivara,-23
+2025-12,2210607,São Raimundo Nonato,Serra da Capivara,-22
 2025-12,2210623,Sebastião Barros,Chapada das Mangabeiras,-15
 2025-12,2210631,Sebastião Leal,Tabuleiros do Alto Parnaíba,-20
 2025-12,2210656,Sigefredo Pacheco,Carnaubais,4
 2025-12,2210706,Simões,Chapada Vale do Itaim,4
 2025-12,2210805,Simplício Mendes,Vale do Canindé,-1
-2025-12,2210904,Socorro do Piauí,Vale dos Rios Piauí e Itaueira,-1
+2025-12,2210904,Socorro do Piauí,Vale dos Rios Piauí e Itaueira,-3
 2025-12,2210938,Sussuapara,Vale do Rio Guaribas,0
 2025-12,2210953,Tamboril do Piauí,Vale dos Rios Piauí e Itaueira,2
 2025-12,2210979,Tanque do Piauí,Vale do Canindé,0
-2025-12,2211001,Teresina,Entre Rios,-2260
+2025-12,2211001,Teresina,Entre Rios,-2301
 2025-12,2211100,União,Entre Rios,-127
 2025-12,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,-69
 2025-12,2211308,Valença do Piauí,Vale do Sambito,-17
@@ -8069,7 +8069,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-01,2200251,Alagoinha do Piauí,Vale do Rio Guaribas,4
 2026-01,2200277,Alegrete do Piauí,Vale do Rio Guaribas,-2
 2026-01,2200301,Alto Longá,Entre Rios,1
-2026-01,2200400,Altos,Entre Rios,-11
+2026-01,2200400,Altos,Entre Rios,-12
 2026-01,2200459,Alvorada do Gurguéia,Chapada das Mangabeiras,1
 2026-01,2200509,Amarante,Entre Rios,-5
 2026-01,2200608,Angical do Piauí,Entre Rios,4
@@ -8089,11 +8089,11 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-01,2201556,Bela Vista do Piauí,Vale do Canindé,0
 2026-01,2201572,Belém do Piauí,Chapada Vale do Itaim,-3
 2026-01,2201606,Beneditinos,Entre Rios,-3
-2026-01,2201705,Bertolínia,Tabuleiros do Alto Parnaíba,3
+2026-01,2201705,Bertolínia,Tabuleiros do Alto Parnaíba,4
 2026-01,2201739,Betânia do Piauí,Chapada Vale do Itaim,-8
 2026-01,2201770,Boa Hora,Carnaubais,-3
 2026-01,2201804,Bocaina,Vale do Rio Guaribas,-1
-2026-01,2201903,Bom Jesus,Chapada das Mangabeiras,67
+2026-01,2201903,Bom Jesus,Chapada das Mangabeiras,70
 2026-01,2201919,Bom Princípio do Piauí,Planície Litorânea,1
 2026-01,2201929,Bonfim do Piauí,Serra da Capivara,-1
 2026-01,2201945,Boqueirão do Piauí,Carnaubais,1
@@ -8109,7 +8109,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-01,2202117,Campo Alegre do Fidalgo,Serra da Capivara,1
 2026-01,2202133,Campo Grande do Piauí,Vale do Rio Guaribas,-1
 2026-01,2202174,Campo Largo do Piauí,Cocais,-5
-2026-01,2202208,Campo Maior,Carnaubais,3
+2026-01,2202208,Campo Maior,Carnaubais,4
 2026-01,2202251,Canavieira,Tabuleiros do Alto Parnaíba,1
 2026-01,2202307,Canto do Buriti,Vale dos Rios Piauí e Itaueira,1
 2026-01,2202406,Capitão de Campos,Carnaubais,6
@@ -8127,7 +8127,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-01,2202778,Colônia do Piauí,Vale do Canindé,-2
 2026-01,2202802,Conceição do Canindé,Vale do Canindé,2
 2026-01,2202851,Coronel José Dias,Serra da Capivara,8
-2026-01,2202901,Corrente,Chapada das Mangabeiras,-6
+2026-01,2202901,Corrente,Chapada das Mangabeiras,-5
 2026-01,2203008,Cristalândia do Piauí,Chapada das Mangabeiras,1
 2026-01,2203107,Cristino Castro,Chapada das Mangabeiras,0
 2026-01,2203206,Curimatá,Chapada das Mangabeiras,0
@@ -8204,7 +8204,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-01,2206803,Nossa Senhora dos Remédios,Cocais,-5
 2026-01,2206902,Novo Oriente do Piauí,Vale do Sambito,0
 2026-01,2206951,Novo Santo Antônio,Carnaubais,0
-2026-01,2207009,Oeiras,Vale do Canindé,39
+2026-01,2207009,Oeiras,Vale do Canindé,38
 2026-01,2207108,Olho D'Água do Piauí,Entre Rios,0
 2026-01,2207207,Padre Marcos,Chapada Vale do Itaim,2
 2026-01,2207306,Paes Landim,Vale dos Rios Piauí e Itaueira,5
@@ -8213,7 +8213,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-01,2207504,Palmeirais,Entre Rios,-3
 2026-01,2207553,Paquetá,Vale do Rio Guaribas,0
 2026-01,2207603,Parnaguá,Chapada das Mangabeiras,-7
-2026-01,2207702,Parnaíba,Planície Litorânea,-137
+2026-01,2207702,Parnaíba,Planície Litorânea,-134
 2026-01,2207751,Passagem Franca do Piauí,Entre Rios,-2
 2026-01,2207777,Patos do Piauí,Chapada Vale do Itaim,-63
 2026-01,2207793,Pau D'Arco do Piauí,Entre Rios,3
@@ -8222,11 +8222,11 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-01,2207900,Pedro II,Cocais,-1
 2026-01,2207934,Pedro Laurentino,Vale dos Rios Piauí e Itaueira,1
 2026-01,2207959,Nova Santa Rita,Vale dos Rios Piauí e Itaueira,3
-2026-01,2208007,Picos,Vale do Rio Guaribas,117
+2026-01,2208007,Picos,Vale do Rio Guaribas,116
 2026-01,2208106,Pimenteiras,Vale do Sambito,0
 2026-01,2208205,Pio IX,Vale do Rio Guaribas,-17
 2026-01,2208304,Piracuruca,Cocais,1
-2026-01,2208403,Piripiri,Cocais,58
+2026-01,2208403,Piripiri,Cocais,55
 2026-01,2208502,Porto,Cocais,3
 2026-01,2208551,Porto Alegre do Piauí,Tabuleiros do Alto Parnaíba,0
 2026-01,2208601,Prata do Piauí,Vale do Sambito,3
@@ -8257,7 +8257,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-01,2209906,São João da Serra,Carnaubais,0
 2026-01,2209955,São João da Varjota,Vale do Canindé,-2
 2026-01,2209971,São João do Arraial,Cocais,-1
-2026-01,2210003,São João do Piauí,Serra da Capivara,24
+2026-01,2210003,São João do Piauí,Serra da Capivara,22
 2026-01,2210052,São José do Divino,Cocais,-5
 2026-01,2210102,São José do Peixe,Vale dos Rios Piauí e Itaueira,-2
 2026-01,2210201,São José do Piauí,Vale do Rio Guaribas,1
@@ -8268,7 +8268,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-01,2210391,São Miguel do Fidalgo,Vale dos Rios Piauí e Itaueira,4
 2026-01,2210409,São Miguel do Tapuio,Carnaubais,-2
 2026-01,2210508,São Pedro do Piauí,Entre Rios,3
-2026-01,2210607,São Raimundo Nonato,Serra da Capivara,50
+2026-01,2210607,São Raimundo Nonato,Serra da Capivara,51
 2026-01,2210623,Sebastião Barros,Chapada das Mangabeiras,-1
 2026-01,2210631,Sebastião Leal,Tabuleiros do Alto Parnaíba,-19
 2026-01,2210656,Sigefredo Pacheco,Carnaubais,2
@@ -8278,10 +8278,10 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-01,2210938,Sussuapara,Vale do Rio Guaribas,-5
 2026-01,2210953,Tamboril do Piauí,Vale dos Rios Piauí e Itaueira,1
 2026-01,2210979,Tanque do Piauí,Vale do Canindé,1
-2026-01,2211001,Teresina,Entre Rios,144
+2026-01,2211001,Teresina,Entre Rios,147
 2026-01,2211100,União,Entre Rios,-5
-2026-01,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,16
-2026-01,2211308,Valença do Piauí,Vale do Sambito,30
+2026-01,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,17
+2026-01,2211308,Valença do Piauí,Vale do Sambito,31
 2026-01,2211357,Várzea Branca,Serra da Capivara,0
 2026-01,2211407,Várzea Grande,Vale do Sambito,1
 2026-01,2211506,Vera Mendes,Vale do Rio Guaribas,-2
@@ -8289,7 +8289,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-01,2211704,Wall Ferraz,Vale do Canindé,-1
 2026-02,2200053,Acauã,Chapada Vale do Itaim,2
 2026-02,2200103,Agricolândia,Entre Rios,3
-2026-02,2200202,Água Branca,Entre Rios,-13
+2026-02,2200202,Água Branca,Entre Rios,-12
 2026-02,2200251,Alagoinha do Piauí,Vale do Rio Guaribas,-3
 2026-02,2200277,Alegrete do Piauí,Vale do Rio Guaribas,-2
 2026-02,2200301,Alto Longá,Entre Rios,-3
@@ -8304,7 +8304,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-02,2201002,Arraial,Vale dos Rios Piauí e Itaueira,0
 2026-02,2201051,Assunção do Piauí,Carnaubais,-1
 2026-02,2201101,Avelino Lopes,Chapada das Mangabeiras,1
-2026-02,2201150,Baixa Grande do Ribeiro,Tabuleiros do Alto Parnaíba,220
+2026-02,2201150,Baixa Grande do Ribeiro,Tabuleiros do Alto Parnaíba,221
 2026-02,2201176,Barra D'Alcântara,Vale do Sambito,7
 2026-02,2201200,Barras,Cocais,7
 2026-02,2201309,Barreiras do Piauí,Chapada das Mangabeiras,2
@@ -8317,7 +8317,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-02,2201739,Betânia do Piauí,Chapada Vale do Itaim,-6
 2026-02,2201770,Boa Hora,Carnaubais,1
 2026-02,2201804,Bocaina,Vale do Rio Guaribas,1
-2026-02,2201903,Bom Jesus,Chapada das Mangabeiras,147
+2026-02,2201903,Bom Jesus,Chapada das Mangabeiras,153
 2026-02,2201919,Bom Princípio do Piauí,Planície Litorânea,0
 2026-02,2201929,Bonfim do Piauí,Serra da Capivara,-1
 2026-02,2201945,Boqueirão do Piauí,Carnaubais,-3
@@ -8327,15 +8327,15 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-02,2202026,Buriti dos Montes,Carnaubais,-1
 2026-02,2202059,Cabeceiras do Piauí,Carnaubais,-2
 2026-02,2202075,Cajazeiras do Piauí,Vale do Canindé,0
-2026-02,2202083,Cajueiro da Praia,Planície Litorânea,1
+2026-02,2202083,Cajueiro da Praia,Planície Litorânea,2
 2026-02,2202091,Caldeirão Grande do Piauí,Chapada Vale do Itaim,1
 2026-02,2202109,Campinas do Piauí,Vale do Canindé,0
 2026-02,2202117,Campo Alegre do Fidalgo,Serra da Capivara,0
 2026-02,2202133,Campo Grande do Piauí,Vale do Rio Guaribas,0
 2026-02,2202174,Campo Largo do Piauí,Cocais,9
-2026-02,2202208,Campo Maior,Carnaubais,-4
+2026-02,2202208,Campo Maior,Carnaubais,-3
 2026-02,2202251,Canavieira,Tabuleiros do Alto Parnaíba,0
-2026-02,2202307,Canto do Buriti,Vale dos Rios Piauí e Itaueira,-17
+2026-02,2202307,Canto do Buriti,Vale dos Rios Piauí e Itaueira,-16
 2026-02,2202406,Capitão de Campos,Carnaubais,-5
 2026-02,2202455,Capitão Gervásio Oliveira,Serra da Capivara,6
 2026-02,2202505,Caracol,Serra da Capivara,0
@@ -8365,11 +8365,11 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-02,2203453,Dom Inocêncio,Serra da Capivara,-1
 2026-02,2203503,Elesbão Veloso,Vale do Sambito,9
 2026-02,2203602,Eliseu Martins,Chapada das Mangabeiras,-4
-2026-02,2203701,Esperantina,Cocais,-2
+2026-02,2203701,Esperantina,Cocais,-3
 2026-02,2203750,Fartura do Piauí,Serra da Capivara,-1
 2026-02,2203800,Flores do Piauí,Vale dos Rios Piauí e Itaueira,1
 2026-02,2203859,Floresta do Piauí,Vale do Canindé,0
-2026-02,2203909,Floriano,Vale dos Rios Piauí e Itaueira,36
+2026-02,2203909,Floriano,Vale dos Rios Piauí e Itaueira,37
 2026-02,2204006,Francinópolis,Vale do Sambito,-1
 2026-02,2204105,Francisco Ayres,Vale dos Rios Piauí e Itaueira,0
 2026-02,2204154,Francisco Macedo,Chapada Vale do Itaim,-1
@@ -8377,7 +8377,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-02,2204303,Fronteiras,Vale do Rio Guaribas,-13
 2026-02,2204352,Geminiano,Vale do Rio Guaribas,5
 2026-02,2204402,Gilbués,Chapada das Mangabeiras,-2
-2026-02,2204501,Guadalupe,Tabuleiros do Alto Parnaíba,-9
+2026-02,2204501,Guadalupe,Tabuleiros do Alto Parnaíba,-7
 2026-02,2204550,Guaribas,Serra da Capivara,0
 2026-02,2204600,Hugo Napoleão,Entre Rios,-1
 2026-02,2204659,Ilha Grande,Planície Litorânea,1
@@ -8428,7 +8428,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-02,2206803,Nossa Senhora dos Remédios,Cocais,0
 2026-02,2206902,Novo Oriente do Piauí,Vale do Sambito,2
 2026-02,2206951,Novo Santo Antônio,Carnaubais,2
-2026-02,2207009,Oeiras,Vale do Canindé,-15
+2026-02,2207009,Oeiras,Vale do Canindé,-14
 2026-02,2207108,Olho D'Água do Piauí,Entre Rios,-2
 2026-02,2207207,Padre Marcos,Chapada Vale do Itaim,4
 2026-02,2207306,Paes Landim,Vale dos Rios Piauí e Itaueira,-4
@@ -8437,7 +8437,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-02,2207504,Palmeirais,Entre Rios,-7
 2026-02,2207553,Paquetá,Vale do Rio Guaribas,0
 2026-02,2207603,Parnaguá,Chapada das Mangabeiras,-2
-2026-02,2207702,Parnaíba,Planície Litorânea,-73
+2026-02,2207702,Parnaíba,Planície Litorânea,-64
 2026-02,2207751,Passagem Franca do Piauí,Entre Rios,-3
 2026-02,2207777,Patos do Piauí,Chapada Vale do Itaim,69
 2026-02,2207793,Pau D'Arco do Piauí,Entre Rios,1
@@ -8446,7 +8446,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-02,2207900,Pedro II,Cocais,16
 2026-02,2207934,Pedro Laurentino,Vale dos Rios Piauí e Itaueira,4
 2026-02,2207959,Nova Santa Rita,Vale dos Rios Piauí e Itaueira,0
-2026-02,2208007,Picos,Vale do Rio Guaribas,-69
+2026-02,2208007,Picos,Vale do Rio Guaribas,-67
 2026-02,2208106,Pimenteiras,Vale do Sambito,0
 2026-02,2208205,Pio IX,Vale do Rio Guaribas,-3
 2026-02,2208304,Piracuruca,Cocais,52
@@ -8481,7 +8481,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-02,2209906,São João da Serra,Carnaubais,1
 2026-02,2209955,São João da Varjota,Vale do Canindé,2
 2026-02,2209971,São João do Arraial,Cocais,1
-2026-02,2210003,São João do Piauí,Serra da Capivara,32
+2026-02,2210003,São João do Piauí,Serra da Capivara,33
 2026-02,2210052,São José do Divino,Cocais,-3
 2026-02,2210102,São José do Peixe,Vale dos Rios Piauí e Itaueira,-2
 2026-02,2210201,São José do Piauí,Vale do Rio Guaribas,-1
@@ -8492,7 +8492,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-02,2210391,São Miguel do Fidalgo,Vale dos Rios Piauí e Itaueira,4
 2026-02,2210409,São Miguel do Tapuio,Carnaubais,-1
 2026-02,2210508,São Pedro do Piauí,Entre Rios,-13
-2026-02,2210607,São Raimundo Nonato,Serra da Capivara,71
+2026-02,2210607,São Raimundo Nonato,Serra da Capivara,70
 2026-02,2210623,Sebastião Barros,Chapada das Mangabeiras,2
 2026-02,2210631,Sebastião Leal,Tabuleiros do Alto Parnaíba,35
 2026-02,2210656,Sigefredo Pacheco,Carnaubais,0
@@ -8502,9 +8502,9 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-02,2210938,Sussuapara,Vale do Rio Guaribas,3
 2026-02,2210953,Tamboril do Piauí,Vale dos Rios Piauí e Itaueira,-2
 2026-02,2210979,Tanque do Piauí,Vale do Canindé,-1
-2026-02,2211001,Teresina,Entre Rios,817
-2026-02,2211100,União,Entre Rios,2
-2026-02,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,156
+2026-02,2211001,Teresina,Entre Rios,825
+2026-02,2211100,União,Entre Rios,3
+2026-02,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,157
 2026-02,2211308,Valença do Piauí,Vale do Sambito,-5
 2026-02,2211357,Várzea Branca,Serra da Capivara,1
 2026-02,2211407,Várzea Grande,Vale do Sambito,-2
@@ -8513,11 +8513,11 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-02,2211704,Wall Ferraz,Vale do Canindé,-1
 2026-03,2200053,Acauã,Chapada Vale do Itaim,0
 2026-03,2200103,Agricolândia,Entre Rios,1
-2026-03,2200202,Água Branca,Entre Rios,-19
+2026-03,2200202,Água Branca,Entre Rios,-18
 2026-03,2200251,Alagoinha do Piauí,Vale do Rio Guaribas,2
 2026-03,2200277,Alegrete do Piauí,Vale do Rio Guaribas,2
 2026-03,2200301,Alto Longá,Entre Rios,3
-2026-03,2200400,Altos,Entre Rios,-26
+2026-03,2200400,Altos,Entre Rios,-24
 2026-03,2200459,Alvorada do Gurguéia,Chapada das Mangabeiras,3
 2026-03,2200509,Amarante,Entre Rios,2
 2026-03,2200608,Angical do Piauí,Entre Rios,1
@@ -8541,7 +8541,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-03,2201739,Betânia do Piauí,Chapada Vale do Itaim,3
 2026-03,2201770,Boa Hora,Carnaubais,-2
 2026-03,2201804,Bocaina,Vale do Rio Guaribas,0
-2026-03,2201903,Bom Jesus,Chapada das Mangabeiras,188
+2026-03,2201903,Bom Jesus,Chapada das Mangabeiras,191
 2026-03,2201919,Bom Princípio do Piauí,Planície Litorânea,1
 2026-03,2201929,Bonfim do Piauí,Serra da Capivara,1
 2026-03,2201945,Boqueirão do Piauí,Carnaubais,0
@@ -8557,7 +8557,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-03,2202117,Campo Alegre do Fidalgo,Serra da Capivara,-2
 2026-03,2202133,Campo Grande do Piauí,Vale do Rio Guaribas,2
 2026-03,2202174,Campo Largo do Piauí,Cocais,4
-2026-03,2202208,Campo Maior,Carnaubais,-279
+2026-03,2202208,Campo Maior,Carnaubais,-277
 2026-03,2202251,Canavieira,Tabuleiros do Alto Parnaíba,-2
 2026-03,2202307,Canto do Buriti,Vale dos Rios Piauí e Itaueira,16
 2026-03,2202406,Capitão de Campos,Carnaubais,9
@@ -8593,7 +8593,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-03,2203750,Fartura do Piauí,Serra da Capivara,4
 2026-03,2203800,Flores do Piauí,Vale dos Rios Piauí e Itaueira,0
 2026-03,2203859,Floresta do Piauí,Vale do Canindé,0
-2026-03,2203909,Floriano,Vale dos Rios Piauí e Itaueira,132
+2026-03,2203909,Floriano,Vale dos Rios Piauí e Itaueira,135
 2026-03,2204006,Francinópolis,Vale do Sambito,2
 2026-03,2204105,Francisco Ayres,Vale dos Rios Piauí e Itaueira,0
 2026-03,2204154,Francisco Macedo,Chapada Vale do Itaim,1
@@ -8601,7 +8601,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-03,2204303,Fronteiras,Vale do Rio Guaribas,56
 2026-03,2204352,Geminiano,Vale do Rio Guaribas,0
 2026-03,2204402,Gilbués,Chapada das Mangabeiras,12
-2026-03,2204501,Guadalupe,Tabuleiros do Alto Parnaíba,-24
+2026-03,2204501,Guadalupe,Tabuleiros do Alto Parnaíba,-23
 2026-03,2204550,Guaribas,Serra da Capivara,2
 2026-03,2204600,Hugo Napoleão,Entre Rios,2
 2026-03,2204659,Ilha Grande,Planície Litorânea,0
@@ -8618,7 +8618,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-03,2205359,João Costa,Serra da Capivara,2
 2026-03,2205409,Joaquim Pires,Cocais,1
 2026-03,2205458,Joca Marques,Cocais,0
-2026-03,2205508,José de Freitas,Entre Rios,12
+2026-03,2205508,José de Freitas,Entre Rios,11
 2026-03,2205516,Juazeiro do Piauí,Carnaubais,0
 2026-03,2205524,Júlio Borges,Chapada das Mangabeiras,2
 2026-03,2205532,Jurema,Serra da Capivara,1
@@ -8652,7 +8652,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-03,2206803,Nossa Senhora dos Remédios,Cocais,-1
 2026-03,2206902,Novo Oriente do Piauí,Vale do Sambito,-2
 2026-03,2206951,Novo Santo Antônio,Carnaubais,1
-2026-03,2207009,Oeiras,Vale do Canindé,50
+2026-03,2207009,Oeiras,Vale do Canindé,51
 2026-03,2207108,Olho D'Água do Piauí,Entre Rios,-1
 2026-03,2207207,Padre Marcos,Chapada Vale do Itaim,32
 2026-03,2207306,Paes Landim,Vale dos Rios Piauí e Itaueira,-3
@@ -8661,7 +8661,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-03,2207504,Palmeirais,Entre Rios,2
 2026-03,2207553,Paquetá,Vale do Rio Guaribas,-2
 2026-03,2207603,Parnaguá,Chapada das Mangabeiras,-6
-2026-03,2207702,Parnaíba,Planície Litorânea,124
+2026-03,2207702,Parnaíba,Planície Litorânea,130
 2026-03,2207751,Passagem Franca do Piauí,Entre Rios,-1
 2026-03,2207777,Patos do Piauí,Chapada Vale do Itaim,9
 2026-03,2207793,Pau D'Arco do Piauí,Entre Rios,2
@@ -8670,24 +8670,24 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-03,2207900,Pedro II,Cocais,2
 2026-03,2207934,Pedro Laurentino,Vale dos Rios Piauí e Itaueira,0
 2026-03,2207959,Nova Santa Rita,Vale dos Rios Piauí e Itaueira,0
-2026-03,2208007,Picos,Vale do Rio Guaribas,121
+2026-03,2208007,Picos,Vale do Rio Guaribas,120
 2026-03,2208106,Pimenteiras,Vale do Sambito,2
 2026-03,2208205,Pio IX,Vale do Rio Guaribas,1
 2026-03,2208304,Piracuruca,Cocais,42
-2026-03,2208403,Piripiri,Cocais,12
+2026-03,2208403,Piripiri,Cocais,11
 2026-03,2208502,Porto,Cocais,2
 2026-03,2208551,Porto Alegre do Piauí,Tabuleiros do Alto Parnaíba,0
 2026-03,2208601,Prata do Piauí,Vale do Sambito,1
 2026-03,2208650,Queimada Nova,Chapada Vale do Itaim,7
 2026-03,2208700,Redenção do Gurguéia,Chapada das Mangabeiras,3
-2026-03,2208809,Regeneração,Entre Rios,-18
+2026-03,2208809,Regeneração,Entre Rios,-17
 2026-03,2208858,Riacho Frio,Chapada das Mangabeiras,0
 2026-03,2208874,Ribeira do Piauí,Vale dos Rios Piauí e Itaueira,1
 2026-03,2208908,Ribeiro Gonçalves,Tabuleiros do Alto Parnaíba,17
 2026-03,2209005,Rio Grande do Piauí,Vale dos Rios Piauí e Itaueira,-1
 2026-03,2209104,Santa Cruz do Piauí,Vale do Canindé,3
 2026-03,2209153,Santa Cruz dos Milagres,Vale do Sambito,2
-2026-03,2209203,Santa Filomena,Chapada das Mangabeiras,28
+2026-03,2209203,Santa Filomena,Chapada das Mangabeiras,27
 2026-03,2209302,Santa Luz,Chapada das Mangabeiras,-1
 2026-03,2209351,Santana do Piauí,Vale do Rio Guaribas,0
 2026-03,2209377,Santa Rosa do Piauí,Vale do Canindé,-1
@@ -8705,7 +8705,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-03,2209906,São João da Serra,Carnaubais,-3
 2026-03,2209955,São João da Varjota,Vale do Canindé,5
 2026-03,2209971,São João do Arraial,Cocais,0
-2026-03,2210003,São João do Piauí,Serra da Capivara,61
+2026-03,2210003,São João do Piauí,Serra da Capivara,62
 2026-03,2210052,São José do Divino,Cocais,2
 2026-03,2210102,São José do Peixe,Vale dos Rios Piauí e Itaueira,0
 2026-03,2210201,São José do Piauí,Vale do Rio Guaribas,34
@@ -8720,15 +8720,15 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-03,2210623,Sebastião Barros,Chapada das Mangabeiras,-1
 2026-03,2210631,Sebastião Leal,Tabuleiros do Alto Parnaíba,32
 2026-03,2210656,Sigefredo Pacheco,Carnaubais,-2
-2026-03,2210706,Simões,Chapada Vale do Itaim,17
+2026-03,2210706,Simões,Chapada Vale do Itaim,16
 2026-03,2210805,Simplício Mendes,Vale do Canindé,8
 2026-03,2210904,Socorro do Piauí,Vale dos Rios Piauí e Itaueira,-5
 2026-03,2210938,Sussuapara,Vale do Rio Guaribas,8
 2026-03,2210953,Tamboril do Piauí,Vale dos Rios Piauí e Itaueira,0
 2026-03,2210979,Tanque do Piauí,Vale do Canindé,-2
-2026-03,2211001,Teresina,Entre Rios,2029
-2026-03,2211100,União,Entre Rios,140
-2026-03,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,133
+2026-03,2211001,Teresina,Entre Rios,2067
+2026-03,2211100,União,Entre Rios,141
+2026-03,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,134
 2026-03,2211308,Valença do Piauí,Vale do Sambito,10
 2026-03,2211357,Várzea Branca,Serra da Capivara,-1
 2026-03,2211407,Várzea Grande,Vale do Sambito,-2
@@ -8754,18 +8754,18 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-04,2201101,Avelino Lopes,Chapada das Mangabeiras,9
 2026-04,2201150,Baixa Grande do Ribeiro,Tabuleiros do Alto Parnaíba,-172
 2026-04,2201176,Barra D'Alcântara,Vale do Sambito,-5
-2026-04,2201200,Barras,Cocais,5
+2026-04,2201200,Barras,Cocais,7
 2026-04,2201309,Barreiras do Piauí,Chapada das Mangabeiras,-11
 2026-04,2201408,Barro Duro,Entre Rios,9
 2026-04,2201507,Batalha,Cocais,2
-2026-04,2201556,Bela Vista do Piauí,Vale do Canindé,3
+2026-04,2201556,Bela Vista do Piauí,Vale do Canindé,4
 2026-04,2201572,Belém do Piauí,Chapada Vale do Itaim,2
 2026-04,2201606,Beneditinos,Entre Rios,-5
-2026-04,2201705,Bertolínia,Tabuleiros do Alto Parnaíba,-1
+2026-04,2201705,Bertolínia,Tabuleiros do Alto Parnaíba,0
 2026-04,2201739,Betânia do Piauí,Chapada Vale do Itaim,-3
 2026-04,2201770,Boa Hora,Carnaubais,0
 2026-04,2201804,Bocaina,Vale do Rio Guaribas,-1
-2026-04,2201903,Bom Jesus,Chapada das Mangabeiras,13
+2026-04,2201903,Bom Jesus,Chapada das Mangabeiras,18
 2026-04,2201919,Bom Princípio do Piauí,Planície Litorânea,11
 2026-04,2201929,Bonfim do Piauí,Serra da Capivara,-1
 2026-04,2201945,Boqueirão do Piauí,Carnaubais,1
@@ -8786,7 +8786,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-04,2202307,Canto do Buriti,Vale dos Rios Piauí e Itaueira,33
 2026-04,2202406,Capitão de Campos,Carnaubais,7
 2026-04,2202455,Capitão Gervásio Oliveira,Serra da Capivara,0
-2026-04,2202505,Caracol,Serra da Capivara,5
+2026-04,2202505,Caracol,Serra da Capivara,6
 2026-04,2202539,Caraúbas do Piauí,Planície Litorânea,-19
 2026-04,2202554,Caridade do Piauí,Chapada Vale do Itaim,1
 2026-04,2202604,Castelo do Piauí,Carnaubais,17
@@ -8801,7 +8801,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-04,2202851,Coronel José Dias,Serra da Capivara,1
 2026-04,2202901,Corrente,Chapada das Mangabeiras,-4
 2026-04,2203008,Cristalândia do Piauí,Chapada das Mangabeiras,-2
-2026-04,2203107,Cristino Castro,Chapada das Mangabeiras,-3
+2026-04,2203107,Cristino Castro,Chapada das Mangabeiras,-2
 2026-04,2203206,Curimatá,Chapada das Mangabeiras,3
 2026-04,2203230,Currais,Chapada das Mangabeiras,-31
 2026-04,2203255,Curralinhos,Entre Rios,3
@@ -8813,11 +8813,11 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-04,2203453,Dom Inocêncio,Serra da Capivara,12
 2026-04,2203503,Elesbão Veloso,Vale do Sambito,-5
 2026-04,2203602,Eliseu Martins,Chapada das Mangabeiras,3
-2026-04,2203701,Esperantina,Cocais,31
+2026-04,2203701,Esperantina,Cocais,32
 2026-04,2203750,Fartura do Piauí,Serra da Capivara,3
 2026-04,2203800,Flores do Piauí,Vale dos Rios Piauí e Itaueira,2
 2026-04,2203859,Floresta do Piauí,Vale do Canindé,0
-2026-04,2203909,Floriano,Vale dos Rios Piauí e Itaueira,-9
+2026-04,2203909,Floriano,Vale dos Rios Piauí e Itaueira,-11
 2026-04,2204006,Francinópolis,Vale do Sambito,-1
 2026-04,2204105,Francisco Ayres,Vale dos Rios Piauí e Itaueira,0
 2026-04,2204154,Francisco Macedo,Chapada Vale do Itaim,0
@@ -8842,7 +8842,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-04,2205359,João Costa,Serra da Capivara,0
 2026-04,2205409,Joaquim Pires,Cocais,8
 2026-04,2205458,Joca Marques,Cocais,-1
-2026-04,2205508,José de Freitas,Entre Rios,1
+2026-04,2205508,José de Freitas,Entre Rios,4
 2026-04,2205516,Juazeiro do Piauí,Carnaubais,4
 2026-04,2205524,Júlio Borges,Chapada das Mangabeiras,-2
 2026-04,2205532,Jurema,Serra da Capivara,0
@@ -8885,26 +8885,26 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-04,2207504,Palmeirais,Entre Rios,-7
 2026-04,2207553,Paquetá,Vale do Rio Guaribas,0
 2026-04,2207603,Parnaguá,Chapada das Mangabeiras,-3
-2026-04,2207702,Parnaíba,Planície Litorânea,10
+2026-04,2207702,Parnaíba,Planície Litorânea,11
 2026-04,2207751,Passagem Franca do Piauí,Entre Rios,2
 2026-04,2207777,Patos do Piauí,Chapada Vale do Itaim,19
 2026-04,2207793,Pau D'Arco do Piauí,Entre Rios,10
-2026-04,2207801,Paulistana,Chapada Vale do Itaim,-37
+2026-04,2207801,Paulistana,Chapada Vale do Itaim,-36
 2026-04,2207850,Pavussu,Vale dos Rios Piauí e Itaueira,1
-2026-04,2207900,Pedro II,Cocais,11
+2026-04,2207900,Pedro II,Cocais,12
 2026-04,2207934,Pedro Laurentino,Vale dos Rios Piauí e Itaueira,-2
 2026-04,2207959,Nova Santa Rita,Vale dos Rios Piauí e Itaueira,-1
-2026-04,2208007,Picos,Vale do Rio Guaribas,84
+2026-04,2208007,Picos,Vale do Rio Guaribas,87
 2026-04,2208106,Pimenteiras,Vale do Sambito,0
 2026-04,2208205,Pio IX,Vale do Rio Guaribas,0
 2026-04,2208304,Piracuruca,Cocais,16
-2026-04,2208403,Piripiri,Cocais,0
+2026-04,2208403,Piripiri,Cocais,-4
 2026-04,2208502,Porto,Cocais,-3
 2026-04,2208551,Porto Alegre do Piauí,Tabuleiros do Alto Parnaíba,-3
 2026-04,2208601,Prata do Piauí,Vale do Sambito,0
-2026-04,2208650,Queimada Nova,Chapada Vale do Itaim,18
+2026-04,2208650,Queimada Nova,Chapada Vale do Itaim,19
 2026-04,2208700,Redenção do Gurguéia,Chapada das Mangabeiras,-2
-2026-04,2208809,Regeneração,Entre Rios,25
+2026-04,2208809,Regeneração,Entre Rios,26
 2026-04,2208858,Riacho Frio,Chapada das Mangabeiras,-3
 2026-04,2208874,Ribeira do Piauí,Vale dos Rios Piauí e Itaueira,0
 2026-04,2208908,Ribeiro Gonçalves,Tabuleiros do Alto Parnaíba,-42
@@ -8940,19 +8940,19 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-04,2210391,São Miguel do Fidalgo,Vale dos Rios Piauí e Itaueira,0
 2026-04,2210409,São Miguel do Tapuio,Carnaubais,1
 2026-04,2210508,São Pedro do Piauí,Entre Rios,-5
-2026-04,2210607,São Raimundo Nonato,Serra da Capivara,33
+2026-04,2210607,São Raimundo Nonato,Serra da Capivara,32
 2026-04,2210623,Sebastião Barros,Chapada das Mangabeiras,16
 2026-04,2210631,Sebastião Leal,Tabuleiros do Alto Parnaíba,-35
 2026-04,2210656,Sigefredo Pacheco,Carnaubais,2
 2026-04,2210706,Simões,Chapada Vale do Itaim,6
-2026-04,2210805,Simplício Mendes,Vale do Canindé,0
+2026-04,2210805,Simplício Mendes,Vale do Canindé,1
 2026-04,2210904,Socorro do Piauí,Vale dos Rios Piauí e Itaueira,-1
 2026-04,2210938,Sussuapara,Vale do Rio Guaribas,1
 2026-04,2210953,Tamboril do Piauí,Vale dos Rios Piauí e Itaueira,0
 2026-04,2210979,Tanque do Piauí,Vale do Canindé,0
-2026-04,2211001,Teresina,Entre Rios,625
+2026-04,2211001,Teresina,Entre Rios,659
 2026-04,2211100,União,Entre Rios,216
-2026-04,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,8
+2026-04,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,9
 2026-04,2211308,Valença do Piauí,Vale do Sambito,11
 2026-04,2211357,Várzea Branca,Serra da Capivara,1
 2026-04,2211407,Várzea Grande,Vale do Sambito,-1
@@ -8961,11 +8961,11 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-04,2211704,Wall Ferraz,Vale do Canindé,1
 2026-05,2200053,Acauã,Chapada Vale do Itaim,0
 2026-05,2200103,Agricolândia,Entre Rios,-2
-2026-05,2200202,Água Branca,Entre Rios,-18
+2026-05,2200202,Água Branca,Entre Rios,-17
 2026-05,2200251,Alagoinha do Piauí,Vale do Rio Guaribas,-1
 2026-05,2200277,Alegrete do Piauí,Vale do Rio Guaribas,-3
 2026-05,2200301,Alto Longá,Entre Rios,-1
-2026-05,2200400,Altos,Entre Rios,22
+2026-05,2200400,Altos,Entre Rios,24
 2026-05,2200459,Alvorada do Gurguéia,Chapada das Mangabeiras,-2
 2026-05,2200509,Amarante,Entre Rios,-3
 2026-05,2200608,Angical do Piauí,Entre Rios,2
@@ -8975,10 +8975,10 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-05,2200954,Aroeiras do Itaim,Vale do Rio Guaribas,0
 2026-05,2201002,Arraial,Vale dos Rios Piauí e Itaueira,-2
 2026-05,2201051,Assunção do Piauí,Carnaubais,1
-2026-05,2201101,Avelino Lopes,Chapada das Mangabeiras,0
-2026-05,2201150,Baixa Grande do Ribeiro,Tabuleiros do Alto Parnaíba,-64
+2026-05,2201101,Avelino Lopes,Chapada das Mangabeiras,1
+2026-05,2201150,Baixa Grande do Ribeiro,Tabuleiros do Alto Parnaíba,-65
 2026-05,2201176,Barra D'Alcântara,Vale do Sambito,-5
-2026-05,2201200,Barras,Cocais,4
+2026-05,2201200,Barras,Cocais,6
 2026-05,2201309,Barreiras do Piauí,Chapada das Mangabeiras,4
 2026-05,2201408,Barro Duro,Entre Rios,-13
 2026-05,2201507,Batalha,Cocais,15
@@ -8989,7 +8989,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-05,2201739,Betânia do Piauí,Chapada Vale do Itaim,6
 2026-05,2201770,Boa Hora,Carnaubais,0
 2026-05,2201804,Bocaina,Vale do Rio Guaribas,0
-2026-05,2201903,Bom Jesus,Chapada das Mangabeiras,-3
+2026-05,2201903,Bom Jesus,Chapada das Mangabeiras,1
 2026-05,2201919,Bom Princípio do Piauí,Planície Litorânea,-1
 2026-05,2201929,Bonfim do Piauí,Serra da Capivara,0
 2026-05,2201945,Boqueirão do Piauí,Carnaubais,-2
@@ -9005,7 +9005,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-05,2202117,Campo Alegre do Fidalgo,Serra da Capivara,0
 2026-05,2202133,Campo Grande do Piauí,Vale do Rio Guaribas,0
 2026-05,2202174,Campo Largo do Piauí,Cocais,-1
-2026-05,2202208,Campo Maior,Carnaubais,24
+2026-05,2202208,Campo Maior,Carnaubais,26
 2026-05,2202251,Canavieira,Tabuleiros do Alto Parnaíba,-1
 2026-05,2202307,Canto do Buriti,Vale dos Rios Piauí e Itaueira,36
 2026-05,2202406,Capitão de Campos,Carnaubais,10
@@ -9025,7 +9025,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-05,2202851,Coronel José Dias,Serra da Capivara,2
 2026-05,2202901,Corrente,Chapada das Mangabeiras,-7
 2026-05,2203008,Cristalândia do Piauí,Chapada das Mangabeiras,-1
-2026-05,2203107,Cristino Castro,Chapada das Mangabeiras,-130
+2026-05,2203107,Cristino Castro,Chapada das Mangabeiras,-131
 2026-05,2203206,Curimatá,Chapada das Mangabeiras,-1
 2026-05,2203230,Currais,Chapada das Mangabeiras,-46
 2026-05,2203255,Curralinhos,Entre Rios,7
@@ -9041,7 +9041,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-05,2203750,Fartura do Piauí,Serra da Capivara,-1
 2026-05,2203800,Flores do Piauí,Vale dos Rios Piauí e Itaueira,1
 2026-05,2203859,Floresta do Piauí,Vale do Canindé,-1
-2026-05,2203909,Floriano,Vale dos Rios Piauí e Itaueira,42
+2026-05,2203909,Floriano,Vale dos Rios Piauí e Itaueira,43
 2026-05,2204006,Francinópolis,Vale do Sambito,43
 2026-05,2204105,Francisco Ayres,Vale dos Rios Piauí e Itaueira,-1
 2026-05,2204154,Francisco Macedo,Chapada Vale do Itaim,3
@@ -9066,7 +9066,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-05,2205359,João Costa,Serra da Capivara,-1
 2026-05,2205409,Joaquim Pires,Cocais,3
 2026-05,2205458,Joca Marques,Cocais,0
-2026-05,2205508,José de Freitas,Entre Rios,-5
+2026-05,2205508,José de Freitas,Entre Rios,-4
 2026-05,2205516,Juazeiro do Piauí,Carnaubais,4
 2026-05,2205524,Júlio Borges,Chapada das Mangabeiras,0
 2026-05,2205532,Jurema,Serra da Capivara,-2
@@ -9078,7 +9078,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-05,2205599,Lagoa do Sítio,Vale do Sambito,-3
 2026-05,2205607,Landri Sales,Tabuleiros do Alto Parnaíba,4
 2026-05,2205706,Luís Correia,Planície Litorânea,2
-2026-05,2205805,Luzilândia,Cocais,25
+2026-05,2205805,Luzilândia,Cocais,26
 2026-05,2205854,Madeiro,Cocais,-1
 2026-05,2205904,Manoel Emídio,Chapada das Mangabeiras,7
 2026-05,2205953,Marcolândia,Chapada Vale do Itaim,-9
@@ -9109,20 +9109,20 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-05,2207504,Palmeirais,Entre Rios,0
 2026-05,2207553,Paquetá,Vale do Rio Guaribas,0
 2026-05,2207603,Parnaguá,Chapada das Mangabeiras,3
-2026-05,2207702,Parnaíba,Planície Litorânea,59
+2026-05,2207702,Parnaíba,Planície Litorânea,61
 2026-05,2207751,Passagem Franca do Piauí,Entre Rios,0
-2026-05,2207777,Patos do Piauí,Chapada Vale do Itaim,3
+2026-05,2207777,Patos do Piauí,Chapada Vale do Itaim,9
 2026-05,2207793,Pau D'Arco do Piauí,Entre Rios,18
 2026-05,2207801,Paulistana,Chapada Vale do Itaim,-8
 2026-05,2207850,Pavussu,Vale dos Rios Piauí e Itaueira,2
 2026-05,2207900,Pedro II,Cocais,-5
 2026-05,2207934,Pedro Laurentino,Vale dos Rios Piauí e Itaueira,0
 2026-05,2207959,Nova Santa Rita,Vale dos Rios Piauí e Itaueira,-1
-2026-05,2208007,Picos,Vale do Rio Guaribas,-41
+2026-05,2208007,Picos,Vale do Rio Guaribas,-35
 2026-05,2208106,Pimenteiras,Vale do Sambito,-4
 2026-05,2208205,Pio IX,Vale do Rio Guaribas,7
 2026-05,2208304,Piracuruca,Cocais,-4
-2026-05,2208403,Piripiri,Cocais,-6
+2026-05,2208403,Piripiri,Cocais,-8
 2026-05,2208502,Porto,Cocais,9
 2026-05,2208551,Porto Alegre do Piauí,Tabuleiros do Alto Parnaíba,-2
 2026-05,2208601,Prata do Piauí,Vale do Sambito,0
@@ -9131,11 +9131,11 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-05,2208809,Regeneração,Entre Rios,0
 2026-05,2208858,Riacho Frio,Chapada das Mangabeiras,0
 2026-05,2208874,Ribeira do Piauí,Vale dos Rios Piauí e Itaueira,2
-2026-05,2208908,Ribeiro Gonçalves,Tabuleiros do Alto Parnaíba,-30
+2026-05,2208908,Ribeiro Gonçalves,Tabuleiros do Alto Parnaíba,-29
 2026-05,2209005,Rio Grande do Piauí,Vale dos Rios Piauí e Itaueira,3
 2026-05,2209104,Santa Cruz do Piauí,Vale do Canindé,-2
 2026-05,2209153,Santa Cruz dos Milagres,Vale do Sambito,-1
-2026-05,2209203,Santa Filomena,Chapada das Mangabeiras,-42
+2026-05,2209203,Santa Filomena,Chapada das Mangabeiras,-41
 2026-05,2209302,Santa Luz,Chapada das Mangabeiras,6
 2026-05,2209351,Santana do Piauí,Vale do Rio Guaribas,-2
 2026-05,2209377,Santa Rosa do Piauí,Vale do Canindé,1
@@ -9174,10 +9174,10 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-05,2210938,Sussuapara,Vale do Rio Guaribas,-5
 2026-05,2210953,Tamboril do Piauí,Vale dos Rios Piauí e Itaueira,1
 2026-05,2210979,Tanque do Piauí,Vale do Canindé,2
-2026-05,2211001,Teresina,Entre Rios,988
-2026-05,2211100,União,Entre Rios,370
-2026-05,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,177
-2026-05,2211308,Valença do Piauí,Vale do Sambito,9
+2026-05,2211001,Teresina,Entre Rios,1021
+2026-05,2211100,União,Entre Rios,371
+2026-05,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,179
+2026-05,2211308,Valença do Piauí,Vale do Sambito,8
 2026-05,2211357,Várzea Branca,Serra da Capivara,1
 2026-05,2211407,Várzea Grande,Vale do Sambito,-1
 2026-05,2211506,Vera Mendes,Vale do Rio Guaribas,-4
@@ -9185,11 +9185,11 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-05,2211704,Wall Ferraz,Vale do Canindé,1
 2026-06,2200053,Acauã,Chapada Vale do Itaim,-3
 2026-06,2200103,Agricolândia,Entre Rios,-1
-2026-06,2200202,Água Branca,Entre Rios,8
+2026-06,2200202,Água Branca,Entre Rios,9
 2026-06,2200251,Alagoinha do Piauí,Vale do Rio Guaribas,2
 2026-06,2200277,Alegrete do Piauí,Vale do Rio Guaribas,-4
 2026-06,2200301,Alto Longá,Entre Rios,-6
-2026-06,2200400,Altos,Entre Rios,4
+2026-06,2200400,Altos,Entre Rios,5
 2026-06,2200459,Alvorada do Gurguéia,Chapada das Mangabeiras,9
 2026-06,2200509,Amarante,Entre Rios,1
 2026-06,2200608,Angical do Piauí,Entre Rios,-2
@@ -9199,7 +9199,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-06,2200954,Aroeiras do Itaim,Vale do Rio Guaribas,1
 2026-06,2201002,Arraial,Vale dos Rios Piauí e Itaueira,-1
 2026-06,2201051,Assunção do Piauí,Carnaubais,-2
-2026-06,2201101,Avelino Lopes,Chapada das Mangabeiras,-2
+2026-06,2201101,Avelino Lopes,Chapada das Mangabeiras,-1
 2026-06,2201150,Baixa Grande do Ribeiro,Tabuleiros do Alto Parnaíba,45
 2026-06,2201176,Barra D'Alcântara,Vale do Sambito,-3
 2026-06,2201200,Barras,Cocais,10
@@ -9209,14 +9209,14 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-06,2201556,Bela Vista do Piauí,Vale do Canindé,0
 2026-06,2201572,Belém do Piauí,Chapada Vale do Itaim,-6
 2026-06,2201606,Beneditinos,Entre Rios,5
-2026-06,2201705,Bertolínia,Tabuleiros do Alto Parnaíba,8
+2026-06,2201705,Bertolínia,Tabuleiros do Alto Parnaíba,9
 2026-06,2201739,Betânia do Piauí,Chapada Vale do Itaim,-2
 2026-06,2201770,Boa Hora,Carnaubais,2
 2026-06,2201804,Bocaina,Vale do Rio Guaribas,0
-2026-06,2201903,Bom Jesus,Chapada das Mangabeiras,-47
+2026-06,2201903,Bom Jesus,Chapada das Mangabeiras,-44
 2026-06,2201919,Bom Princípio do Piauí,Planície Litorânea,-5
 2026-06,2201929,Bonfim do Piauí,Serra da Capivara,2
-2026-06,2201945,Boqueirão do Piauí,Carnaubais,5
+2026-06,2201945,Boqueirão do Piauí,Carnaubais,6
 2026-06,2201960,Brasileira,Cocais,-3
 2026-06,2201988,Brejo do Piauí,Vale dos Rios Piauí e Itaueira,1
 2026-06,2202000,Buriti dos Lopes,Planície Litorânea,12
@@ -9229,7 +9229,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-06,2202117,Campo Alegre do Fidalgo,Serra da Capivara,1
 2026-06,2202133,Campo Grande do Piauí,Vale do Rio Guaribas,1
 2026-06,2202174,Campo Largo do Piauí,Cocais,-2
-2026-06,2202208,Campo Maior,Carnaubais,8
+2026-06,2202208,Campo Maior,Carnaubais,10
 2026-06,2202251,Canavieira,Tabuleiros do Alto Parnaíba,-1
 2026-06,2202307,Canto do Buriti,Vale dos Rios Piauí e Itaueira,48
 2026-06,2202406,Capitão de Campos,Carnaubais,6
@@ -9243,11 +9243,11 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-06,2202711,Cocal de Telha,Carnaubais,-1
 2026-06,2202729,Cocal dos Alves,Planície Litorânea,1
 2026-06,2202737,Coivaras,Entre Rios,8
-2026-06,2202752,Colônia do Gurguéia,Chapada das Mangabeiras,43
+2026-06,2202752,Colônia do Gurguéia,Chapada das Mangabeiras,44
 2026-06,2202778,Colônia do Piauí,Vale do Canindé,-5
 2026-06,2202802,Conceição do Canindé,Vale do Canindé,0
 2026-06,2202851,Coronel José Dias,Serra da Capivara,1
-2026-06,2202901,Corrente,Chapada das Mangabeiras,49
+2026-06,2202901,Corrente,Chapada das Mangabeiras,50
 2026-06,2203008,Cristalândia do Piauí,Chapada das Mangabeiras,3
 2026-06,2203107,Cristino Castro,Chapada das Mangabeiras,-4
 2026-06,2203206,Curimatá,Chapada das Mangabeiras,-8
@@ -9265,7 +9265,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-06,2203750,Fartura do Piauí,Serra da Capivara,1
 2026-06,2203800,Flores do Piauí,Vale dos Rios Piauí e Itaueira,-1
 2026-06,2203859,Floresta do Piauí,Vale do Canindé,0
-2026-06,2203909,Floriano,Vale dos Rios Piauí e Itaueira,91
+2026-06,2203909,Floriano,Vale dos Rios Piauí e Itaueira,92
 2026-06,2204006,Francinópolis,Vale do Sambito,6
 2026-06,2204105,Francisco Ayres,Vale dos Rios Piauí e Itaueira,0
 2026-06,2204154,Francisco Macedo,Chapada Vale do Itaim,0
@@ -9288,7 +9288,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-06,2205276,Jatobá do Piauí,Carnaubais,-1
 2026-06,2205300,Jerumenha,Tabuleiros do Alto Parnaíba,0
 2026-06,2205359,João Costa,Serra da Capivara,-2
-2026-06,2205409,Joaquim Pires,Cocais,12
+2026-06,2205409,Joaquim Pires,Cocais,13
 2026-06,2205458,Joca Marques,Cocais,1
 2026-06,2205508,José de Freitas,Entre Rios,36
 2026-06,2205516,Juazeiro do Piauí,Carnaubais,0
@@ -9301,10 +9301,10 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-06,2205581,Lagoa do Piauí,Entre Rios,-7
 2026-06,2205599,Lagoa do Sítio,Vale do Sambito,0
 2026-06,2205607,Landri Sales,Tabuleiros do Alto Parnaíba,-3
-2026-06,2205706,Luís Correia,Planície Litorânea,-4
+2026-06,2205706,Luís Correia,Planície Litorânea,-3
 2026-06,2205805,Luzilândia,Cocais,9
 2026-06,2205854,Madeiro,Cocais,0
-2026-06,2205904,Manoel Emídio,Chapada das Mangabeiras,3
+2026-06,2205904,Manoel Emídio,Chapada das Mangabeiras,4
 2026-06,2205953,Marcolândia,Chapada Vale do Itaim,-19
 2026-06,2206001,Marcos Parente,Tabuleiros do Alto Parnaíba,4
 2026-06,2206050,Massapê do Piauí,Chapada Vale do Itaim,0
@@ -9333,20 +9333,20 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-06,2207504,Palmeirais,Entre Rios,5
 2026-06,2207553,Paquetá,Vale do Rio Guaribas,0
 2026-06,2207603,Parnaguá,Chapada das Mangabeiras,4
-2026-06,2207702,Parnaíba,Planície Litorânea,182
+2026-06,2207702,Parnaíba,Planície Litorânea,188
 2026-06,2207751,Passagem Franca do Piauí,Entre Rios,1
 2026-06,2207777,Patos do Piauí,Chapada Vale do Itaim,-1
 2026-06,2207793,Pau D'Arco do Piauí,Entre Rios,0
-2026-06,2207801,Paulistana,Chapada Vale do Itaim,3
+2026-06,2207801,Paulistana,Chapada Vale do Itaim,4
 2026-06,2207850,Pavussu,Vale dos Rios Piauí e Itaueira,-1
 2026-06,2207900,Pedro II,Cocais,-27
 2026-06,2207934,Pedro Laurentino,Vale dos Rios Piauí e Itaueira,3
 2026-06,2207959,Nova Santa Rita,Vale dos Rios Piauí e Itaueira,-1
-2026-06,2208007,Picos,Vale do Rio Guaribas,107
+2026-06,2208007,Picos,Vale do Rio Guaribas,111
 2026-06,2208106,Pimenteiras,Vale do Sambito,-3
 2026-06,2208205,Pio IX,Vale do Rio Guaribas,-1
 2026-06,2208304,Piracuruca,Cocais,35
-2026-06,2208403,Piripiri,Cocais,-1
+2026-06,2208403,Piripiri,Cocais,1
 2026-06,2208502,Porto,Cocais,-1
 2026-06,2208551,Porto Alegre do Piauí,Tabuleiros do Alto Parnaíba,0
 2026-06,2208601,Prata do Piauí,Vale do Sambito,0
@@ -9359,7 +9359,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-06,2209005,Rio Grande do Piauí,Vale dos Rios Piauí e Itaueira,0
 2026-06,2209104,Santa Cruz do Piauí,Vale do Canindé,0
 2026-06,2209153,Santa Cruz dos Milagres,Vale do Sambito,-1
-2026-06,2209203,Santa Filomena,Chapada das Mangabeiras,37
+2026-06,2209203,Santa Filomena,Chapada das Mangabeiras,38
 2026-06,2209302,Santa Luz,Chapada das Mangabeiras,1
 2026-06,2209351,Santana do Piauí,Vale do Rio Guaribas,0
 2026-06,2209377,Santa Rosa do Piauí,Vale do Canindé,1
@@ -9377,7 +9377,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-06,2209906,São João da Serra,Carnaubais,-1
 2026-06,2209955,São João da Varjota,Vale do Canindé,2
 2026-06,2209971,São João do Arraial,Cocais,17
-2026-06,2210003,São João do Piauí,Serra da Capivara,68
+2026-06,2210003,São João do Piauí,Serra da Capivara,70
 2026-06,2210052,São José do Divino,Cocais,6
 2026-06,2210102,São José do Peixe,Vale dos Rios Piauí e Itaueira,4
 2026-06,2210201,São José do Piauí,Vale do Rio Guaribas,1
@@ -9398,9 +9398,9 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-06,2210938,Sussuapara,Vale do Rio Guaribas,11
 2026-06,2210953,Tamboril do Piauí,Vale dos Rios Piauí e Itaueira,1
 2026-06,2210979,Tanque do Piauí,Vale do Canindé,0
-2026-06,2211001,Teresina,Entre Rios,723
-2026-06,2211100,União,Entre Rios,1130
-2026-06,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,20
+2026-06,2211001,Teresina,Entre Rios,777
+2026-06,2211100,União,Entre Rios,1180
+2026-06,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,21
 2026-06,2211308,Valença do Piauí,Vale do Sambito,49
 2026-06,2211357,Várzea Branca,Serra da Capivara,1
 2026-06,2211407,Várzea Grande,Vale do Sambito,5
@@ -9412,8 +9412,8 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-07,2200202,Água Branca,Entre Rios,14
 2026-07,2200251,Alagoinha do Piauí,Vale do Rio Guaribas,-1
 2026-07,2200277,Alegrete do Piauí,Vale do Rio Guaribas,-3
-2026-07,2200301,Alto Longá,Entre Rios,6
-2026-07,2200400,Altos,Entre Rios,31
+2026-07,2200301,Alto Longá,Entre Rios,7
+2026-07,2200400,Altos,Entre Rios,33
 2026-07,2200459,Alvorada do Gurguéia,Chapada das Mangabeiras,0
 2026-07,2200509,Amarante,Entre Rios,10
 2026-07,2200608,Angical do Piauí,Entre Rios,1
@@ -9426,8 +9426,8 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-07,2201101,Avelino Lopes,Chapada das Mangabeiras,3
 2026-07,2201150,Baixa Grande do Ribeiro,Tabuleiros do Alto Parnaíba,33
 2026-07,2201176,Barra D'Alcântara,Vale do Sambito,-1
-2026-07,2201200,Barras,Cocais,16
-2026-07,2201309,Barreiras do Piauí,Chapada das Mangabeiras,-2
+2026-07,2201200,Barras,Cocais,17
+2026-07,2201309,Barreiras do Piauí,Chapada das Mangabeiras,-1
 2026-07,2201408,Barro Duro,Entre Rios,-5
 2026-07,2201507,Batalha,Cocais,-23
 2026-07,2201556,Bela Vista do Piauí,Vale do Canindé,0
@@ -9437,23 +9437,23 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-07,2201739,Betânia do Piauí,Chapada Vale do Itaim,-7
 2026-07,2201770,Boa Hora,Carnaubais,-2
 2026-07,2201804,Bocaina,Vale do Rio Guaribas,1
-2026-07,2201903,Bom Jesus,Chapada das Mangabeiras,31
+2026-07,2201903,Bom Jesus,Chapada das Mangabeiras,35
 2026-07,2201919,Bom Princípio do Piauí,Planície Litorânea,-1
 2026-07,2201929,Bonfim do Piauí,Serra da Capivara,-1
 2026-07,2201945,Boqueirão do Piauí,Carnaubais,-1
 2026-07,2201960,Brasileira,Cocais,-2
 2026-07,2201988,Brejo do Piauí,Vale dos Rios Piauí e Itaueira,2
-2026-07,2202000,Buriti dos Lopes,Planície Litorânea,11
+2026-07,2202000,Buriti dos Lopes,Planície Litorânea,13
 2026-07,2202026,Buriti dos Montes,Carnaubais,4
 2026-07,2202059,Cabeceiras do Piauí,Carnaubais,-3
 2026-07,2202075,Cajazeiras do Piauí,Vale do Canindé,0
-2026-07,2202083,Cajueiro da Praia,Planície Litorânea,13
+2026-07,2202083,Cajueiro da Praia,Planície Litorânea,14
 2026-07,2202091,Caldeirão Grande do Piauí,Chapada Vale do Itaim,0
 2026-07,2202109,Campinas do Piauí,Vale do Canindé,1
 2026-07,2202117,Campo Alegre do Fidalgo,Serra da Capivara,1
 2026-07,2202133,Campo Grande do Piauí,Vale do Rio Guaribas,1
 2026-07,2202174,Campo Largo do Piauí,Cocais,0
-2026-07,2202208,Campo Maior,Carnaubais,65
+2026-07,2202208,Campo Maior,Carnaubais,63
 2026-07,2202251,Canavieira,Tabuleiros do Alto Parnaíba,1
 2026-07,2202307,Canto do Buriti,Vale dos Rios Piauí e Itaueira,-30
 2026-07,2202406,Capitão de Campos,Carnaubais,1
@@ -9461,35 +9461,35 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-07,2202505,Caracol,Serra da Capivara,2
 2026-07,2202539,Caraúbas do Piauí,Planície Litorânea,-3
 2026-07,2202554,Caridade do Piauí,Chapada Vale do Itaim,1
-2026-07,2202604,Castelo do Piauí,Carnaubais,37
+2026-07,2202604,Castelo do Piauí,Carnaubais,40
 2026-07,2202653,Caxingó,Planície Litorânea,2
 2026-07,2202703,Cocal,Planície Litorânea,-3
-2026-07,2202711,Cocal de Telha,Carnaubais,3
+2026-07,2202711,Cocal de Telha,Carnaubais,4
 2026-07,2202729,Cocal dos Alves,Planície Litorânea,0
 2026-07,2202737,Coivaras,Entre Rios,2
 2026-07,2202752,Colônia do Gurguéia,Chapada das Mangabeiras,9
 2026-07,2202778,Colônia do Piauí,Vale do Canindé,-2
 2026-07,2202802,Conceição do Canindé,Vale do Canindé,-1
 2026-07,2202851,Coronel José Dias,Serra da Capivara,5
-2026-07,2202901,Corrente,Chapada das Mangabeiras,5
+2026-07,2202901,Corrente,Chapada das Mangabeiras,6
 2026-07,2203008,Cristalândia do Piauí,Chapada das Mangabeiras,-1
 2026-07,2203107,Cristino Castro,Chapada das Mangabeiras,-12
 2026-07,2203206,Curimatá,Chapada das Mangabeiras,3
-2026-07,2203230,Currais,Chapada das Mangabeiras,-7
+2026-07,2203230,Currais,Chapada das Mangabeiras,-6
 2026-07,2203255,Curralinhos,Entre Rios,4
 2026-07,2203271,Curral Novo do Piauí,Chapada Vale do Itaim,5
-2026-07,2203305,Demerval Lobão,Entre Rios,3
+2026-07,2203305,Demerval Lobão,Entre Rios,5
 2026-07,2203354,Dirceu Arcoverde,Serra da Capivara,1
 2026-07,2203404,Dom Expedito Lopes,Vale do Rio Guaribas,1
 2026-07,2203420,Domingos Mourão,Cocais,1
 2026-07,2203453,Dom Inocêncio,Serra da Capivara,3
 2026-07,2203503,Elesbão Veloso,Vale do Sambito,0
 2026-07,2203602,Eliseu Martins,Chapada das Mangabeiras,12
-2026-07,2203701,Esperantina,Cocais,15
+2026-07,2203701,Esperantina,Cocais,16
 2026-07,2203750,Fartura do Piauí,Serra da Capivara,1
 2026-07,2203800,Flores do Piauí,Vale dos Rios Piauí e Itaueira,-1
 2026-07,2203859,Floresta do Piauí,Vale do Canindé,0
-2026-07,2203909,Floriano,Vale dos Rios Piauí e Itaueira,-16
+2026-07,2203909,Floriano,Vale dos Rios Piauí e Itaueira,-15
 2026-07,2204006,Francinópolis,Vale do Sambito,-2
 2026-07,2204105,Francisco Ayres,Vale dos Rios Piauí e Itaueira,4
 2026-07,2204154,Francisco Macedo,Chapada Vale do Itaim,7
@@ -9519,7 +9519,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-07,2205524,Júlio Borges,Chapada das Mangabeiras,0
 2026-07,2205532,Jurema,Serra da Capivara,-6
 2026-07,2205540,Lagoinha do Piauí,Entre Rios,-25
-2026-07,2205557,Lagoa Alegre,Entre Rios,0
+2026-07,2205557,Lagoa Alegre,Entre Rios,1
 2026-07,2205565,Lagoa do Barro do Piauí,Serra da Capivara,108
 2026-07,2205573,Lagoa de São Francisco,Cocais,1
 2026-07,2205581,Lagoa do Piauí,Entre Rios,2
@@ -9538,7 +9538,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-07,2206357,Milton Brandão,Cocais,-1
 2026-07,2206407,Monsenhor Gil,Entre Rios,6
 2026-07,2206506,Monsenhor Hipólito,Vale do Rio Guaribas,1
-2026-07,2206605,Monte Alegre do Piauí,Chapada das Mangabeiras,-11
+2026-07,2206605,Monte Alegre do Piauí,Chapada das Mangabeiras,-10
 2026-07,2206654,Morro Cabeça no Tempo,Chapada das Mangabeiras,4
 2026-07,2206670,Morro do Chapéu do Piauí,Cocais,2
 2026-07,2206696,Murici dos Portelas,Planície Litorânea,-1
@@ -9548,7 +9548,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-07,2206803,Nossa Senhora dos Remédios,Cocais,2
 2026-07,2206902,Novo Oriente do Piauí,Vale do Sambito,0
 2026-07,2206951,Novo Santo Antônio,Carnaubais,1
-2026-07,2207009,Oeiras,Vale do Canindé,18
+2026-07,2207009,Oeiras,Vale do Canindé,21
 2026-07,2207108,Olho D'Água do Piauí,Entre Rios,3
 2026-07,2207207,Padre Marcos,Chapada Vale do Itaim,2
 2026-07,2207306,Paes Landim,Vale dos Rios Piauí e Itaueira,4
@@ -9557,11 +9557,11 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-07,2207504,Palmeirais,Entre Rios,-1
 2026-07,2207553,Paquetá,Vale do Rio Guaribas,-1
 2026-07,2207603,Parnaguá,Chapada das Mangabeiras,2
-2026-07,2207702,Parnaíba,Planície Litorânea,61
+2026-07,2207702,Parnaíba,Planície Litorânea,64
 2026-07,2207751,Passagem Franca do Piauí,Entre Rios,3
 2026-07,2207777,Patos do Piauí,Chapada Vale do Itaim,9
 2026-07,2207793,Pau D'Arco do Piauí,Entre Rios,4
-2026-07,2207801,Paulistana,Chapada Vale do Itaim,3
+2026-07,2207801,Paulistana,Chapada Vale do Itaim,4
 2026-07,2207850,Pavussu,Vale dos Rios Piauí e Itaueira,0
 2026-07,2207900,Pedro II,Cocais,14
 2026-07,2207934,Pedro Laurentino,Vale dos Rios Piauí e Itaueira,-1
@@ -9581,7 +9581,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-07,2208874,Ribeira do Piauí,Vale dos Rios Piauí e Itaueira,-2
 2026-07,2208908,Ribeiro Gonçalves,Tabuleiros do Alto Parnaíba,-19
 2026-07,2209005,Rio Grande do Piauí,Vale dos Rios Piauí e Itaueira,15
-2026-07,2209104,Santa Cruz do Piauí,Vale do Canindé,3
+2026-07,2209104,Santa Cruz do Piauí,Vale do Canindé,5
 2026-07,2209153,Santa Cruz dos Milagres,Vale do Sambito,-2
 2026-07,2209203,Santa Filomena,Chapada das Mangabeiras,21
 2026-07,2209302,Santa Luz,Chapada das Mangabeiras,7
@@ -9617,29 +9617,29 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-07,2210631,Sebastião Leal,Tabuleiros do Alto Parnaíba,4
 2026-07,2210656,Sigefredo Pacheco,Carnaubais,0
 2026-07,2210706,Simões,Chapada Vale do Itaim,-5
-2026-07,2210805,Simplício Mendes,Vale do Canindé,4
+2026-07,2210805,Simplício Mendes,Vale do Canindé,3
 2026-07,2210904,Socorro do Piauí,Vale dos Rios Piauí e Itaueira,0
 2026-07,2210938,Sussuapara,Vale do Rio Guaribas,6
 2026-07,2210953,Tamboril do Piauí,Vale dos Rios Piauí e Itaueira,0
 2026-07,2210979,Tanque do Piauí,Vale do Canindé,0
-2026-07,2211001,Teresina,Entre Rios,877
-2026-07,2211100,União,Entre Rios,177
-2026-07,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,143
+2026-07,2211001,Teresina,Entre Rios,923
+2026-07,2211100,União,Entre Rios,187
+2026-07,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,144
 2026-07,2211308,Valença do Piauí,Vale do Sambito,64
 2026-07,2211357,Várzea Branca,Serra da Capivara,1
 2026-07,2211407,Várzea Grande,Vale do Sambito,0
 2026-07,2211506,Vera Mendes,Vale do Rio Guaribas,1
 2026-07,2211605,Vila Nova do Piauí,Vale do Rio Guaribas,4
-2026-07,2211704,Wall Ferraz,Vale do Canindé,1
+2026-07,2211704,Wall Ferraz,Vale do Canindé,0
 2026-08,2200053,Acauã,Chapada Vale do Itaim,-2
 2026-08,2200103,Agricolândia,Entre Rios,-3
-2026-08,2200202,Água Branca,Entre Rios,-11
+2026-08,2200202,Água Branca,Entre Rios,-10
 2026-08,2200251,Alagoinha do Piauí,Vale do Rio Guaribas,0
 2026-08,2200277,Alegrete do Piauí,Vale do Rio Guaribas,3
 2026-08,2200301,Alto Longá,Entre Rios,5
-2026-08,2200400,Altos,Entre Rios,2
+2026-08,2200400,Altos,Entre Rios,0
 2026-08,2200459,Alvorada do Gurguéia,Chapada das Mangabeiras,3
-2026-08,2200509,Amarante,Entre Rios,6
+2026-08,2200509,Amarante,Entre Rios,7
 2026-08,2200608,Angical do Piauí,Entre Rios,5
 2026-08,2200707,Anísio de Abreu,Serra da Capivara,-2
 2026-08,2200806,Antônio Almeida,Tabuleiros do Alto Parnaíba,-11
@@ -9647,7 +9647,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-08,2200954,Aroeiras do Itaim,Vale do Rio Guaribas,-1
 2026-08,2201002,Arraial,Vale dos Rios Piauí e Itaueira,-3
 2026-08,2201051,Assunção do Piauí,Carnaubais,0
-2026-08,2201101,Avelino Lopes,Chapada das Mangabeiras,-1
+2026-08,2201101,Avelino Lopes,Chapada das Mangabeiras,-2
 2026-08,2201150,Baixa Grande do Ribeiro,Tabuleiros do Alto Parnaíba,-33
 2026-08,2201176,Barra D'Alcântara,Vale do Sambito,-2
 2026-08,2201200,Barras,Cocais,10
@@ -9661,31 +9661,31 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-08,2201739,Betânia do Piauí,Chapada Vale do Itaim,5
 2026-08,2201770,Boa Hora,Carnaubais,0
 2026-08,2201804,Bocaina,Vale do Rio Guaribas,1
-2026-08,2201903,Bom Jesus,Chapada das Mangabeiras,42
+2026-08,2201903,Bom Jesus,Chapada das Mangabeiras,49
 2026-08,2201919,Bom Princípio do Piauí,Planície Litorânea,2
 2026-08,2201929,Bonfim do Piauí,Serra da Capivara,-2
 2026-08,2201945,Boqueirão do Piauí,Carnaubais,0
 2026-08,2201960,Brasileira,Cocais,0
 2026-08,2201988,Brejo do Piauí,Vale dos Rios Piauí e Itaueira,1
-2026-08,2202000,Buriti dos Lopes,Planície Litorânea,6
+2026-08,2202000,Buriti dos Lopes,Planície Litorânea,7
 2026-08,2202026,Buriti dos Montes,Carnaubais,-2
 2026-08,2202059,Cabeceiras do Piauí,Carnaubais,2
 2026-08,2202075,Cajazeiras do Piauí,Vale do Canindé,-1
 2026-08,2202083,Cajueiro da Praia,Planície Litorânea,26
 2026-08,2202091,Caldeirão Grande do Piauí,Chapada Vale do Itaim,0
 2026-08,2202109,Campinas do Piauí,Vale do Canindé,-1
-2026-08,2202117,Campo Alegre do Fidalgo,Serra da Capivara,-2
+2026-08,2202117,Campo Alegre do Fidalgo,Serra da Capivara,-1
 2026-08,2202133,Campo Grande do Piauí,Vale do Rio Guaribas,-4
 2026-08,2202174,Campo Largo do Piauí,Cocais,3
-2026-08,2202208,Campo Maior,Carnaubais,30
+2026-08,2202208,Campo Maior,Carnaubais,33
 2026-08,2202251,Canavieira,Tabuleiros do Alto Parnaíba,0
-2026-08,2202307,Canto do Buriti,Vale dos Rios Piauí e Itaueira,-76
-2026-08,2202406,Capitão de Campos,Carnaubais,-14
+2026-08,2202307,Canto do Buriti,Vale dos Rios Piauí e Itaueira,-77
+2026-08,2202406,Capitão de Campos,Carnaubais,-13
 2026-08,2202455,Capitão Gervásio Oliveira,Serra da Capivara,26
-2026-08,2202505,Caracol,Serra da Capivara,21
+2026-08,2202505,Caracol,Serra da Capivara,22
 2026-08,2202539,Caraúbas do Piauí,Planície Litorânea,1
 2026-08,2202554,Caridade do Piauí,Chapada Vale do Itaim,-4
-2026-08,2202604,Castelo do Piauí,Carnaubais,-11
+2026-08,2202604,Castelo do Piauí,Carnaubais,-10
 2026-08,2202653,Caxingó,Planície Litorânea,0
 2026-08,2202703,Cocal,Planície Litorânea,2
 2026-08,2202711,Cocal de Telha,Carnaubais,0
@@ -9702,18 +9702,18 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-08,2203230,Currais,Chapada das Mangabeiras,-19
 2026-08,2203255,Curralinhos,Entre Rios,-1
 2026-08,2203271,Curral Novo do Piauí,Chapada Vale do Itaim,-1
-2026-08,2203305,Demerval Lobão,Entre Rios,3
+2026-08,2203305,Demerval Lobão,Entre Rios,4
 2026-08,2203354,Dirceu Arcoverde,Serra da Capivara,-1
 2026-08,2203404,Dom Expedito Lopes,Vale do Rio Guaribas,-1
 2026-08,2203420,Domingos Mourão,Cocais,0
 2026-08,2203453,Dom Inocêncio,Serra da Capivara,1
 2026-08,2203503,Elesbão Veloso,Vale do Sambito,3
-2026-08,2203602,Eliseu Martins,Chapada das Mangabeiras,-5
-2026-08,2203701,Esperantina,Cocais,34
+2026-08,2203602,Eliseu Martins,Chapada das Mangabeiras,-4
+2026-08,2203701,Esperantina,Cocais,36
 2026-08,2203750,Fartura do Piauí,Serra da Capivara,1
 2026-08,2203800,Flores do Piauí,Vale dos Rios Piauí e Itaueira,0
 2026-08,2203859,Floresta do Piauí,Vale do Canindé,0
-2026-08,2203909,Floriano,Vale dos Rios Piauí e Itaueira,7
+2026-08,2203909,Floriano,Vale dos Rios Piauí e Itaueira,10
 2026-08,2204006,Francinópolis,Vale do Sambito,0
 2026-08,2204105,Francisco Ayres,Vale dos Rios Piauí e Itaueira,-1
 2026-08,2204154,Francisco Macedo,Chapada Vale do Itaim,-3
@@ -9721,7 +9721,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-08,2204303,Fronteiras,Vale do Rio Guaribas,17
 2026-08,2204352,Geminiano,Vale do Rio Guaribas,0
 2026-08,2204402,Gilbués,Chapada das Mangabeiras,-7
-2026-08,2204501,Guadalupe,Tabuleiros do Alto Parnaíba,-7
+2026-08,2204501,Guadalupe,Tabuleiros do Alto Parnaíba,-8
 2026-08,2204550,Guaribas,Serra da Capivara,0
 2026-08,2204600,Hugo Napoleão,Entre Rios,1
 2026-08,2204659,Ilha Grande,Planície Litorânea,2
@@ -9738,26 +9738,26 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-08,2205359,João Costa,Serra da Capivara,3
 2026-08,2205409,Joaquim Pires,Cocais,6
 2026-08,2205458,Joca Marques,Cocais,0
-2026-08,2205508,José de Freitas,Entre Rios,22
+2026-08,2205508,José de Freitas,Entre Rios,23
 2026-08,2205516,Juazeiro do Piauí,Carnaubais,3
 2026-08,2205524,Júlio Borges,Chapada das Mangabeiras,-6
 2026-08,2205532,Jurema,Serra da Capivara,0
-2026-08,2205540,Lagoinha do Piauí,Entre Rios,14
+2026-08,2205540,Lagoinha do Piauí,Entre Rios,17
 2026-08,2205557,Lagoa Alegre,Entre Rios,-1
 2026-08,2205565,Lagoa do Barro do Piauí,Serra da Capivara,149
 2026-08,2205573,Lagoa de São Francisco,Cocais,-1
 2026-08,2205581,Lagoa do Piauí,Entre Rios,-8
 2026-08,2205599,Lagoa do Sítio,Vale do Sambito,-2
 2026-08,2205607,Landri Sales,Tabuleiros do Alto Parnaíba,-2
-2026-08,2205706,Luís Correia,Planície Litorânea,39
-2026-08,2205805,Luzilândia,Cocais,1
+2026-08,2205706,Luís Correia,Planície Litorânea,40
+2026-08,2205805,Luzilândia,Cocais,2
 2026-08,2205854,Madeiro,Cocais,1
 2026-08,2205904,Manoel Emídio,Chapada das Mangabeiras,-3
 2026-08,2205953,Marcolândia,Chapada Vale do Itaim,0
 2026-08,2206001,Marcos Parente,Tabuleiros do Alto Parnaíba,-10
 2026-08,2206050,Massapê do Piauí,Chapada Vale do Itaim,9
 2026-08,2206100,Matias Olímpio,Cocais,8
-2026-08,2206209,Miguel Alves,Entre Rios,4
+2026-08,2206209,Miguel Alves,Entre Rios,6
 2026-08,2206308,Miguel Leão,Entre Rios,7
 2026-08,2206357,Milton Brandão,Cocais,0
 2026-08,2206407,Monsenhor Gil,Entre Rios,3
@@ -9767,7 +9767,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-08,2206670,Morro do Chapéu do Piauí,Cocais,-1
 2026-08,2206696,Murici dos Portelas,Planície Litorânea,0
 2026-08,2206704,Nazaré do Piauí,Vale dos Rios Piauí e Itaueira,0
-2026-08,2206720,Nazária,Entre Rios,10
+2026-08,2206720,Nazária,Entre Rios,11
 2026-08,2206753,Nossa Senhora de Nazaré,Carnaubais,-4
 2026-08,2206803,Nossa Senhora dos Remédios,Cocais,1
 2026-08,2206902,Novo Oriente do Piauí,Vale do Sambito,1
@@ -9781,7 +9781,7 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-08,2207504,Palmeirais,Entre Rios,0
 2026-08,2207553,Paquetá,Vale do Rio Guaribas,0
 2026-08,2207603,Parnaguá,Chapada das Mangabeiras,-1
-2026-08,2207702,Parnaíba,Planície Litorânea,175
+2026-08,2207702,Parnaíba,Planície Litorânea,182
 2026-08,2207751,Passagem Franca do Piauí,Entre Rios,1
 2026-08,2207777,Patos do Piauí,Chapada Vale do Itaim,7
 2026-08,2207793,Pau D'Arco do Piauí,Entre Rios,16
@@ -9790,24 +9790,24 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-08,2207900,Pedro II,Cocais,10
 2026-08,2207934,Pedro Laurentino,Vale dos Rios Piauí e Itaueira,-9
 2026-08,2207959,Nova Santa Rita,Vale dos Rios Piauí e Itaueira,0
-2026-08,2208007,Picos,Vale do Rio Guaribas,112
+2026-08,2208007,Picos,Vale do Rio Guaribas,120
 2026-08,2208106,Pimenteiras,Vale do Sambito,4
 2026-08,2208205,Pio IX,Vale do Rio Guaribas,6
 2026-08,2208304,Piracuruca,Cocais,-7
-2026-08,2208403,Piripiri,Cocais,7
-2026-08,2208502,Porto,Cocais,8
+2026-08,2208403,Piripiri,Cocais,8
+2026-08,2208502,Porto,Cocais,9
 2026-08,2208551,Porto Alegre do Piauí,Tabuleiros do Alto Parnaíba,-9
 2026-08,2208601,Prata do Piauí,Vale do Sambito,-5
 2026-08,2208650,Queimada Nova,Chapada Vale do Itaim,14
 2026-08,2208700,Redenção do Gurguéia,Chapada das Mangabeiras,0
 2026-08,2208809,Regeneração,Entre Rios,16
-2026-08,2208858,Riacho Frio,Chapada das Mangabeiras,-1
+2026-08,2208858,Riacho Frio,Chapada das Mangabeiras,1
 2026-08,2208874,Ribeira do Piauí,Vale dos Rios Piauí e Itaueira,-1
-2026-08,2208908,Ribeiro Gonçalves,Tabuleiros do Alto Parnaíba,1
+2026-08,2208908,Ribeiro Gonçalves,Tabuleiros do Alto Parnaíba,0
 2026-08,2209005,Rio Grande do Piauí,Vale dos Rios Piauí e Itaueira,-7
 2026-08,2209104,Santa Cruz do Piauí,Vale do Canindé,1
 2026-08,2209153,Santa Cruz dos Milagres,Vale do Sambito,4
-2026-08,2209203,Santa Filomena,Chapada das Mangabeiras,64
+2026-08,2209203,Santa Filomena,Chapada das Mangabeiras,66
 2026-08,2209302,Santa Luz,Chapada das Mangabeiras,3
 2026-08,2209351,Santana do Piauí,Vale do Rio Guaribas,0
 2026-08,2209377,Santa Rosa do Piauí,Vale do Canindé,9
@@ -9823,9 +9823,9 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-08,2209856,São João da Canabrava,Vale do Rio Guaribas,0
 2026-08,2209872,São João da Fronteira,Cocais,-3
 2026-08,2209906,São João da Serra,Carnaubais,-1
-2026-08,2209955,São João da Varjota,Vale do Canindé,-2
+2026-08,2209955,São João da Varjota,Vale do Canindé,-1
 2026-08,2209971,São João do Arraial,Cocais,7
-2026-08,2210003,São João do Piauí,Serra da Capivara,210
+2026-08,2210003,São João do Piauí,Serra da Capivara,212
 2026-08,2210052,São José do Divino,Cocais,0
 2026-08,2210102,São José do Peixe,Vale dos Rios Piauí e Itaueira,5
 2026-08,2210201,São José do Piauí,Vale do Rio Guaribas,-1
@@ -9836,34 +9836,34 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-08,2210391,São Miguel do Fidalgo,Vale dos Rios Piauí e Itaueira,-1
 2026-08,2210409,São Miguel do Tapuio,Carnaubais,-1
 2026-08,2210508,São Pedro do Piauí,Entre Rios,-7
-2026-08,2210607,São Raimundo Nonato,Serra da Capivara,18
+2026-08,2210607,São Raimundo Nonato,Serra da Capivara,21
 2026-08,2210623,Sebastião Barros,Chapada das Mangabeiras,20
 2026-08,2210631,Sebastião Leal,Tabuleiros do Alto Parnaíba,3
 2026-08,2210656,Sigefredo Pacheco,Carnaubais,2
-2026-08,2210706,Simões,Chapada Vale do Itaim,6
+2026-08,2210706,Simões,Chapada Vale do Itaim,7
 2026-08,2210805,Simplício Mendes,Vale do Canindé,-2
 2026-08,2210904,Socorro do Piauí,Vale dos Rios Piauí e Itaueira,-5
 2026-08,2210938,Sussuapara,Vale do Rio Guaribas,-12
 2026-08,2210953,Tamboril do Piauí,Vale dos Rios Piauí e Itaueira,0
 2026-08,2210979,Tanque do Piauí,Vale do Canindé,-1
-2026-08,2211001,Teresina,Entre Rios,868
-2026-08,2211100,União,Entre Rios,38
+2026-08,2211001,Teresina,Entre Rios,941
+2026-08,2211100,União,Entre Rios,46
 2026-08,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,62
-2026-08,2211308,Valença do Piauí,Vale do Sambito,5
+2026-08,2211308,Valença do Piauí,Vale do Sambito,6
 2026-08,2211357,Várzea Branca,Serra da Capivara,2
 2026-08,2211407,Várzea Grande,Vale do Sambito,2
 2026-08,2211506,Vera Mendes,Vale do Rio Guaribas,0
 2026-08,2211605,Vila Nova do Piauí,Vale do Rio Guaribas,6
-2026-08,2211704,Wall Ferraz,Vale do Canindé,0
-2026-09,2200053,Acauã,Chapada Vale do Itaim,0
+2026-08,2211704,Wall Ferraz,Vale do Canindé,1
+2026-09,2200053,Acauã,Chapada Vale do Itaim,1
 2026-09,2200103,Agricolândia,Entre Rios,0
-2026-09,2200202,Água Branca,Entre Rios,28
+2026-09,2200202,Água Branca,Entre Rios,30
 2026-09,2200251,Alagoinha do Piauí,Vale do Rio Guaribas,-1
 2026-09,2200277,Alegrete do Piauí,Vale do Rio Guaribas,5
-2026-09,2200301,Alto Longá,Entre Rios,-3
-2026-09,2200400,Altos,Entre Rios,-6
+2026-09,2200301,Alto Longá,Entre Rios,-2
+2026-09,2200400,Altos,Entre Rios,-3
 2026-09,2200459,Alvorada do Gurguéia,Chapada das Mangabeiras,3
-2026-09,2200509,Amarante,Entre Rios,7
+2026-09,2200509,Amarante,Entre Rios,9
 2026-09,2200608,Angical do Piauí,Entre Rios,2
 2026-09,2200707,Anísio de Abreu,Serra da Capivara,1
 2026-09,2200806,Antônio Almeida,Tabuleiros do Alto Parnaíba,-8
@@ -9871,59 +9871,59 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-09,2200954,Aroeiras do Itaim,Vale do Rio Guaribas,-1
 2026-09,2201002,Arraial,Vale dos Rios Piauí e Itaueira,0
 2026-09,2201051,Assunção do Piauí,Carnaubais,0
-2026-09,2201101,Avelino Lopes,Chapada das Mangabeiras,0
-2026-09,2201150,Baixa Grande do Ribeiro,Tabuleiros do Alto Parnaíba,91
+2026-09,2201101,Avelino Lopes,Chapada das Mangabeiras,-1
+2026-09,2201150,Baixa Grande do Ribeiro,Tabuleiros do Alto Parnaíba,93
 2026-09,2201176,Barra D'Alcântara,Vale do Sambito,1
-2026-09,2201200,Barras,Cocais,11
-2026-09,2201309,Barreiras do Piauí,Chapada das Mangabeiras,1
+2026-09,2201200,Barras,Cocais,10
+2026-09,2201309,Barreiras do Piauí,Chapada das Mangabeiras,2
 2026-09,2201408,Barro Duro,Entre Rios,2
-2026-09,2201507,Batalha,Cocais,-4
+2026-09,2201507,Batalha,Cocais,-1
 2026-09,2201556,Bela Vista do Piauí,Vale do Canindé,0
 2026-09,2201572,Belém do Piauí,Chapada Vale do Itaim,-2
-2026-09,2201606,Beneditinos,Entre Rios,-1
+2026-09,2201606,Beneditinos,Entre Rios,-4
 2026-09,2201705,Bertolínia,Tabuleiros do Alto Parnaíba,-13
 2026-09,2201739,Betânia do Piauí,Chapada Vale do Itaim,-1
 2026-09,2201770,Boa Hora,Carnaubais,0
 2026-09,2201804,Bocaina,Vale do Rio Guaribas,0
-2026-09,2201903,Bom Jesus,Chapada das Mangabeiras,34
+2026-09,2201903,Bom Jesus,Chapada das Mangabeiras,36
 2026-09,2201919,Bom Princípio do Piauí,Planície Litorânea,0
 2026-09,2201929,Bonfim do Piauí,Serra da Capivara,-2
 2026-09,2201945,Boqueirão do Piauí,Carnaubais,-1
-2026-09,2201960,Brasileira,Cocais,8
+2026-09,2201960,Brasileira,Cocais,7
 2026-09,2201988,Brejo do Piauí,Vale dos Rios Piauí e Itaueira,-4
-2026-09,2202000,Buriti dos Lopes,Planície Litorânea,17
-2026-09,2202026,Buriti dos Montes,Carnaubais,-1
+2026-09,2202000,Buriti dos Lopes,Planície Litorânea,23
+2026-09,2202026,Buriti dos Montes,Carnaubais,-2
 2026-09,2202059,Cabeceiras do Piauí,Carnaubais,7
 2026-09,2202075,Cajazeiras do Piauí,Vale do Canindé,-1
 2026-09,2202083,Cajueiro da Praia,Planície Litorânea,8
 2026-09,2202091,Caldeirão Grande do Piauí,Chapada Vale do Itaim,0
 2026-09,2202109,Campinas do Piauí,Vale do Canindé,-2
 2026-09,2202117,Campo Alegre do Fidalgo,Serra da Capivara,6
-2026-09,2202133,Campo Grande do Piauí,Vale do Rio Guaribas,1
+2026-09,2202133,Campo Grande do Piauí,Vale do Rio Guaribas,0
 2026-09,2202174,Campo Largo do Piauí,Cocais,-1
-2026-09,2202208,Campo Maior,Carnaubais,32
+2026-09,2202208,Campo Maior,Carnaubais,38
 2026-09,2202251,Canavieira,Tabuleiros do Alto Parnaíba,0
-2026-09,2202307,Canto do Buriti,Vale dos Rios Piauí e Itaueira,-113
-2026-09,2202406,Capitão de Campos,Carnaubais,-3
-2026-09,2202455,Capitão Gervásio Oliveira,Serra da Capivara,29
+2026-09,2202307,Canto do Buriti,Vale dos Rios Piauí e Itaueira,-121
+2026-09,2202406,Capitão de Campos,Carnaubais,-2
+2026-09,2202455,Capitão Gervásio Oliveira,Serra da Capivara,30
 2026-09,2202505,Caracol,Serra da Capivara,0
 2026-09,2202539,Caraúbas do Piauí,Planície Litorânea,1
 2026-09,2202554,Caridade do Piauí,Chapada Vale do Itaim,-2
-2026-09,2202604,Castelo do Piauí,Carnaubais,-18
+2026-09,2202604,Castelo do Piauí,Carnaubais,-16
 2026-09,2202653,Caxingó,Planície Litorânea,0
-2026-09,2202703,Cocal,Planície Litorânea,13
+2026-09,2202703,Cocal,Planície Litorânea,10
 2026-09,2202711,Cocal de Telha,Carnaubais,-3
 2026-09,2202729,Cocal dos Alves,Planície Litorânea,-1
 2026-09,2202737,Coivaras,Entre Rios,-2
 2026-09,2202752,Colônia do Gurguéia,Chapada das Mangabeiras,-53
-2026-09,2202778,Colônia do Piauí,Vale do Canindé,2
+2026-09,2202778,Colônia do Piauí,Vale do Canindé,3
 2026-09,2202802,Conceição do Canindé,Vale do Canindé,0
 2026-09,2202851,Coronel José Dias,Serra da Capivara,-2
-2026-09,2202901,Corrente,Chapada das Mangabeiras,43
+2026-09,2202901,Corrente,Chapada das Mangabeiras,47
 2026-09,2203008,Cristalândia do Piauí,Chapada das Mangabeiras,0
 2026-09,2203107,Cristino Castro,Chapada das Mangabeiras,-2
-2026-09,2203206,Curimatá,Chapada das Mangabeiras,2
-2026-09,2203230,Currais,Chapada das Mangabeiras,-3
+2026-09,2203206,Curimatá,Chapada das Mangabeiras,1
+2026-09,2203230,Currais,Chapada das Mangabeiras,-2
 2026-09,2203255,Curralinhos,Entre Rios,2
 2026-09,2203271,Curral Novo do Piauí,Chapada Vale do Itaim,0
 2026-09,2203305,Demerval Lobão,Entre Rios,-19
@@ -9931,21 +9931,21 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-09,2203404,Dom Expedito Lopes,Vale do Rio Guaribas,1
 2026-09,2203420,Domingos Mourão,Cocais,5
 2026-09,2203453,Dom Inocêncio,Serra da Capivara,5
-2026-09,2203503,Elesbão Veloso,Vale do Sambito,-5
-2026-09,2203602,Eliseu Martins,Chapada das Mangabeiras,-8
-2026-09,2203701,Esperantina,Cocais,15
+2026-09,2203503,Elesbão Veloso,Vale do Sambito,-3
+2026-09,2203602,Eliseu Martins,Chapada das Mangabeiras,-9
+2026-09,2203701,Esperantina,Cocais,28
 2026-09,2203750,Fartura do Piauí,Serra da Capivara,-1
 2026-09,2203800,Flores do Piauí,Vale dos Rios Piauí e Itaueira,1
 2026-09,2203859,Floresta do Piauí,Vale do Canindé,0
-2026-09,2203909,Floriano,Vale dos Rios Piauí e Itaueira,2
-2026-09,2204006,Francinópolis,Vale do Sambito,-3
+2026-09,2203909,Floriano,Vale dos Rios Piauí e Itaueira,15
+2026-09,2204006,Francinópolis,Vale do Sambito,-2
 2026-09,2204105,Francisco Ayres,Vale dos Rios Piauí e Itaueira,0
 2026-09,2204154,Francisco Macedo,Chapada Vale do Itaim,-1
 2026-09,2204204,Francisco Santos,Vale do Rio Guaribas,-10
 2026-09,2204303,Fronteiras,Vale do Rio Guaribas,41
-2026-09,2204352,Geminiano,Vale do Rio Guaribas,-1
+2026-09,2204352,Geminiano,Vale do Rio Guaribas,-2
 2026-09,2204402,Gilbués,Chapada das Mangabeiras,26
-2026-09,2204501,Guadalupe,Tabuleiros do Alto Parnaíba,-2
+2026-09,2204501,Guadalupe,Tabuleiros do Alto Parnaíba,0
 2026-09,2204550,Guaribas,Serra da Capivara,0
 2026-09,2204600,Hugo Napoleão,Entre Rios,-1
 2026-09,2204659,Ilha Grande,Planície Litorânea,2
@@ -9953,50 +9953,50 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-09,2204808,Ipiranga do Piauí,Vale do Sambito,-4
 2026-09,2204907,Isaías Coelho,Vale do Canindé,-1
 2026-09,2205003,Itainópolis,Vale do Rio Guaribas,-1
-2026-09,2205102,Itaueira,Vale dos Rios Piauí e Itaueira,-21
+2026-09,2205102,Itaueira,Vale dos Rios Piauí e Itaueira,-36
 2026-09,2205151,Jacobina do Piauí,Chapada Vale do Itaim,-2
 2026-09,2205201,Jaicós,Chapada Vale do Itaim,-3
 2026-09,2205250,Jardim do Mulato,Entre Rios,1
 2026-09,2205276,Jatobá do Piauí,Carnaubais,0
 2026-09,2205300,Jerumenha,Tabuleiros do Alto Parnaíba,8
 2026-09,2205359,João Costa,Serra da Capivara,4
-2026-09,2205409,Joaquim Pires,Cocais,6
+2026-09,2205409,Joaquim Pires,Cocais,9
 2026-09,2205458,Joca Marques,Cocais,1
-2026-09,2205508,José de Freitas,Entre Rios,-9
+2026-09,2205508,José de Freitas,Entre Rios,-11
 2026-09,2205516,Juazeiro do Piauí,Carnaubais,1
 2026-09,2205524,Júlio Borges,Chapada das Mangabeiras,1
-2026-09,2205532,Jurema,Serra da Capivara,0
-2026-09,2205540,Lagoinha do Piauí,Entre Rios,2
+2026-09,2205532,Jurema,Serra da Capivara,1
+2026-09,2205540,Lagoinha do Piauí,Entre Rios,3
 2026-09,2205557,Lagoa Alegre,Entre Rios,0
-2026-09,2205565,Lagoa do Barro do Piauí,Serra da Capivara,80
+2026-09,2205565,Lagoa do Barro do Piauí,Serra da Capivara,66
 2026-09,2205573,Lagoa de São Francisco,Cocais,2
-2026-09,2205581,Lagoa do Piauí,Entre Rios,-3
+2026-09,2205581,Lagoa do Piauí,Entre Rios,-2
 2026-09,2205599,Lagoa do Sítio,Vale do Sambito,3
-2026-09,2205607,Landri Sales,Tabuleiros do Alto Parnaíba,3
-2026-09,2205706,Luís Correia,Planície Litorânea,5
-2026-09,2205805,Luzilândia,Cocais,0
+2026-09,2205607,Landri Sales,Tabuleiros do Alto Parnaíba,4
+2026-09,2205706,Luís Correia,Planície Litorânea,7
+2026-09,2205805,Luzilândia,Cocais,1
 2026-09,2205854,Madeiro,Cocais,0
 2026-09,2205904,Manoel Emídio,Chapada das Mangabeiras,11
 2026-09,2205953,Marcolândia,Chapada Vale do Itaim,0
-2026-09,2206001,Marcos Parente,Tabuleiros do Alto Parnaíba,2
+2026-09,2206001,Marcos Parente,Tabuleiros do Alto Parnaíba,3
 2026-09,2206050,Massapê do Piauí,Chapada Vale do Itaim,0
 2026-09,2206100,Matias Olímpio,Cocais,8
-2026-09,2206209,Miguel Alves,Entre Rios,-6
+2026-09,2206209,Miguel Alves,Entre Rios,-7
 2026-09,2206308,Miguel Leão,Entre Rios,1
 2026-09,2206357,Milton Brandão,Cocais,-3
-2026-09,2206407,Monsenhor Gil,Entre Rios,-3
+2026-09,2206407,Monsenhor Gil,Entre Rios,-4
 2026-09,2206506,Monsenhor Hipólito,Vale do Rio Guaribas,-1
-2026-09,2206605,Monte Alegre do Piauí,Chapada das Mangabeiras,33
+2026-09,2206605,Monte Alegre do Piauí,Chapada das Mangabeiras,34
 2026-09,2206654,Morro Cabeça no Tempo,Chapada das Mangabeiras,0
 2026-09,2206670,Morro do Chapéu do Piauí,Cocais,2
 2026-09,2206696,Murici dos Portelas,Planície Litorânea,2
 2026-09,2206704,Nazaré do Piauí,Vale dos Rios Piauí e Itaueira,0
-2026-09,2206720,Nazária,Entre Rios,1
+2026-09,2206720,Nazária,Entre Rios,3
 2026-09,2206753,Nossa Senhora de Nazaré,Carnaubais,1
 2026-09,2206803,Nossa Senhora dos Remédios,Cocais,-1
 2026-09,2206902,Novo Oriente do Piauí,Vale do Sambito,-1
-2026-09,2206951,Novo Santo Antônio,Carnaubais,-1
-2026-09,2207009,Oeiras,Vale do Canindé,-1
+2026-09,2206951,Novo Santo Antônio,Carnaubais,0
+2026-09,2207009,Oeiras,Vale do Canindé,4
 2026-09,2207108,Olho D'Água do Piauí,Entre Rios,0
 2026-09,2207207,Padre Marcos,Chapada Vale do Itaim,-2
 2026-09,2207306,Paes Landim,Vale dos Rios Piauí e Itaueira,-2
@@ -10005,34 +10005,34 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-09,2207504,Palmeirais,Entre Rios,1
 2026-09,2207553,Paquetá,Vale do Rio Guaribas,-1
 2026-09,2207603,Parnaguá,Chapada das Mangabeiras,-4
-2026-09,2207702,Parnaíba,Planície Litorânea,271
+2026-09,2207702,Parnaíba,Planície Litorânea,285
 2026-09,2207751,Passagem Franca do Piauí,Entre Rios,8
 2026-09,2207777,Patos do Piauí,Chapada Vale do Itaim,-1
 2026-09,2207793,Pau D'Arco do Piauí,Entre Rios,6
 2026-09,2207801,Paulistana,Chapada Vale do Itaim,-7
-2026-09,2207850,Pavussu,Vale dos Rios Piauí e Itaueira,0
-2026-09,2207900,Pedro II,Cocais,37
+2026-09,2207850,Pavussu,Vale dos Rios Piauí e Itaueira,1
+2026-09,2207900,Pedro II,Cocais,39
 2026-09,2207934,Pedro Laurentino,Vale dos Rios Piauí e Itaueira,0
 2026-09,2207959,Nova Santa Rita,Vale dos Rios Piauí e Itaueira,0
-2026-09,2208007,Picos,Vale do Rio Guaribas,258
+2026-09,2208007,Picos,Vale do Rio Guaribas,269
 2026-09,2208106,Pimenteiras,Vale do Sambito,5
-2026-09,2208205,Pio IX,Vale do Rio Guaribas,7
+2026-09,2208205,Pio IX,Vale do Rio Guaribas,10
 2026-09,2208304,Piracuruca,Cocais,-4
-2026-09,2208403,Piripiri,Cocais,14
-2026-09,2208502,Porto,Cocais,5
+2026-09,2208403,Piripiri,Cocais,11
+2026-09,2208502,Porto,Cocais,4
 2026-09,2208551,Porto Alegre do Piauí,Tabuleiros do Alto Parnaíba,0
 2026-09,2208601,Prata do Piauí,Vale do Sambito,1
-2026-09,2208650,Queimada Nova,Chapada Vale do Itaim,22
+2026-09,2208650,Queimada Nova,Chapada Vale do Itaim,23
 2026-09,2208700,Redenção do Gurguéia,Chapada das Mangabeiras,0
-2026-09,2208809,Regeneração,Entre Rios,-10
+2026-09,2208809,Regeneração,Entre Rios,-9
 2026-09,2208858,Riacho Frio,Chapada das Mangabeiras,-4
 2026-09,2208874,Ribeira do Piauí,Vale dos Rios Piauí e Itaueira,2
-2026-09,2208908,Ribeiro Gonçalves,Tabuleiros do Alto Parnaíba,-10
+2026-09,2208908,Ribeiro Gonçalves,Tabuleiros do Alto Parnaíba,-11
 2026-09,2209005,Rio Grande do Piauí,Vale dos Rios Piauí e Itaueira,-3
 2026-09,2209104,Santa Cruz do Piauí,Vale do Canindé,12
 2026-09,2209153,Santa Cruz dos Milagres,Vale do Sambito,-1
 2026-09,2209203,Santa Filomena,Chapada das Mangabeiras,-28
-2026-09,2209302,Santa Luz,Chapada das Mangabeiras,-2
+2026-09,2209302,Santa Luz,Chapada das Mangabeiras,-3
 2026-09,2209351,Santana do Piauí,Vale do Rio Guaribas,2
 2026-09,2209377,Santa Rosa do Piauí,Vale do Canindé,1
 2026-09,2209401,Santo Antônio de Lisboa,Vale do Rio Guaribas,4
@@ -10042,14 +10042,14 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-09,2209609,São Félix do Piauí,Vale do Sambito,0
 2026-09,2209658,São Francisco de Assis do Piauí,Vale do Canindé,4
 2026-09,2209708,São Francisco do Piauí,Vale do Canindé,-1
-2026-09,2209757,São Gonçalo do Gurguéia,Chapada das Mangabeiras,-1
+2026-09,2209757,São Gonçalo do Gurguéia,Chapada das Mangabeiras,-2
 2026-09,2209807,São Gonçalo do Piauí,Entre Rios,6
 2026-09,2209856,São João da Canabrava,Vale do Rio Guaribas,1
 2026-09,2209872,São João da Fronteira,Cocais,2
-2026-09,2209906,São João da Serra,Carnaubais,1
+2026-09,2209906,São João da Serra,Carnaubais,2
 2026-09,2209955,São João da Varjota,Vale do Canindé,2
 2026-09,2209971,São João do Arraial,Cocais,5
-2026-09,2210003,São João do Piauí,Serra da Capivara,158
+2026-09,2210003,São João do Piauí,Serra da Capivara,155
 2026-09,2210052,São José do Divino,Cocais,1
 2026-09,2210102,São José do Peixe,Vale dos Rios Piauí e Itaueira,-5
 2026-09,2210201,São José do Piauí,Vale do Rio Guaribas,4
@@ -10058,24 +10058,248 @@ competencia,cod_mun,municipio,territorio,saldo
 2026-09,2210375,São Luis do Piauí,Vale do Rio Guaribas,0
 2026-09,2210383,São Miguel da Baixa Grande,Vale do Sambito,-3
 2026-09,2210391,São Miguel do Fidalgo,Vale dos Rios Piauí e Itaueira,0
-2026-09,2210409,São Miguel do Tapuio,Carnaubais,5
+2026-09,2210409,São Miguel do Tapuio,Carnaubais,6
 2026-09,2210508,São Pedro do Piauí,Entre Rios,4
-2026-09,2210607,São Raimundo Nonato,Serra da Capivara,11
+2026-09,2210607,São Raimundo Nonato,Serra da Capivara,7
 2026-09,2210623,Sebastião Barros,Chapada das Mangabeiras,4
-2026-09,2210631,Sebastião Leal,Tabuleiros do Alto Parnaíba,7
-2026-09,2210656,Sigefredo Pacheco,Carnaubais,3
+2026-09,2210631,Sebastião Leal,Tabuleiros do Alto Parnaíba,6
+2026-09,2210656,Sigefredo Pacheco,Carnaubais,2
 2026-09,2210706,Simões,Chapada Vale do Itaim,0
 2026-09,2210805,Simplício Mendes,Vale do Canindé,3
 2026-09,2210904,Socorro do Piauí,Vale dos Rios Piauí e Itaueira,1
 2026-09,2210938,Sussuapara,Vale do Rio Guaribas,10
 2026-09,2210953,Tamboril do Piauí,Vale dos Rios Piauí e Itaueira,1
 2026-09,2210979,Tanque do Piauí,Vale do Canindé,1
-2026-09,2211001,Teresina,Entre Rios,60
-2026-09,2211100,União,Entre Rios,-19
-2026-09,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,134
+2026-09,2211001,Teresina,Entre Rios,187
+2026-09,2211100,União,Entre Rios,-21
+2026-09,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,136
 2026-09,2211308,Valença do Piauí,Vale do Sambito,8
 2026-09,2211357,Várzea Branca,Serra da Capivara,-1
 2026-09,2211407,Várzea Grande,Vale do Sambito,2
 2026-09,2211506,Vera Mendes,Vale do Rio Guaribas,0
 2026-09,2211605,Vila Nova do Piauí,Vale do Rio Guaribas,-1
-2026-09,2211704,Wall Ferraz,Vale do Canindé,-2
+2026-09,2211704,Wall Ferraz,Vale do Canindé,-4
+2026-10,2200053,Acauã,Chapada Vale do Itaim,5
+2026-10,2200103,Agricolândia,Entre Rios,-3
+2026-10,2200202,Água Branca,Entre Rios,-1
+2026-10,2200251,Alagoinha do Piauí,Vale do Rio Guaribas,0
+2026-10,2200277,Alegrete do Piauí,Vale do Rio Guaribas,2
+2026-10,2200301,Alto Longá,Entre Rios,-6
+2026-10,2200400,Altos,Entre Rios,-9
+2026-10,2200459,Alvorada do Gurguéia,Chapada das Mangabeiras,-7
+2026-10,2200509,Amarante,Entre Rios,-3
+2026-10,2200608,Angical do Piauí,Entre Rios,-3
+2026-10,2200707,Anísio de Abreu,Serra da Capivara,-3
+2026-10,2200806,Antônio Almeida,Tabuleiros do Alto Parnaíba,-6
+2026-10,2200905,Aroazes,Vale do Sambito,0
+2026-10,2200954,Aroeiras do Itaim,Vale do Rio Guaribas,-1
+2026-10,2201002,Arraial,Vale dos Rios Piauí e Itaueira,-3
+2026-10,2201051,Assunção do Piauí,Carnaubais,-2
+2026-10,2201101,Avelino Lopes,Chapada das Mangabeiras,1
+2026-10,2201150,Baixa Grande do Ribeiro,Tabuleiros do Alto Parnaíba,130
+2026-10,2201176,Barra D'Alcântara,Vale do Sambito,-2
+2026-10,2201200,Barras,Cocais,4
+2026-10,2201309,Barreiras do Piauí,Chapada das Mangabeiras,4
+2026-10,2201408,Barro Duro,Entre Rios,0
+2026-10,2201507,Batalha,Cocais,-10
+2026-10,2201556,Bela Vista do Piauí,Vale do Canindé,0
+2026-10,2201572,Belém do Piauí,Chapada Vale do Itaim,1
+2026-10,2201606,Beneditinos,Entre Rios,7
+2026-10,2201705,Bertolínia,Tabuleiros do Alto Parnaíba,-48
+2026-10,2201739,Betânia do Piauí,Chapada Vale do Itaim,0
+2026-10,2201770,Boa Hora,Carnaubais,2
+2026-10,2201804,Bocaina,Vale do Rio Guaribas,0
+2026-10,2201903,Bom Jesus,Chapada das Mangabeiras,31
+2026-10,2201919,Bom Princípio do Piauí,Planície Litorânea,-1
+2026-10,2201929,Bonfim do Piauí,Serra da Capivara,-1
+2026-10,2201945,Boqueirão do Piauí,Carnaubais,4
+2026-10,2201960,Brasileira,Cocais,-3
+2026-10,2201988,Brejo do Piauí,Vale dos Rios Piauí e Itaueira,0
+2026-10,2202000,Buriti dos Lopes,Planície Litorânea,12
+2026-10,2202026,Buriti dos Montes,Carnaubais,4
+2026-10,2202059,Cabeceiras do Piauí,Carnaubais,1
+2026-10,2202075,Cajazeiras do Piauí,Vale do Canindé,0
+2026-10,2202083,Cajueiro da Praia,Planície Litorânea,5
+2026-10,2202091,Caldeirão Grande do Piauí,Chapada Vale do Itaim,2
+2026-10,2202109,Campinas do Piauí,Vale do Canindé,3
+2026-10,2202117,Campo Alegre do Fidalgo,Serra da Capivara,0
+2026-10,2202133,Campo Grande do Piauí,Vale do Rio Guaribas,-2
+2026-10,2202174,Campo Largo do Piauí,Cocais,1
+2026-10,2202208,Campo Maior,Carnaubais,0
+2026-10,2202251,Canavieira,Tabuleiros do Alto Parnaíba,-3
+2026-10,2202307,Canto do Buriti,Vale dos Rios Piauí e Itaueira,-21
+2026-10,2202406,Capitão de Campos,Carnaubais,1
+2026-10,2202455,Capitão Gervásio Oliveira,Serra da Capivara,19
+2026-10,2202505,Caracol,Serra da Capivara,2
+2026-10,2202539,Caraúbas do Piauí,Planície Litorânea,0
+2026-10,2202554,Caridade do Piauí,Chapada Vale do Itaim,2
+2026-10,2202604,Castelo do Piauí,Carnaubais,15
+2026-10,2202653,Caxingó,Planície Litorânea,0
+2026-10,2202703,Cocal,Planície Litorânea,8
+2026-10,2202711,Cocal de Telha,Carnaubais,-5
+2026-10,2202729,Cocal dos Alves,Planície Litorânea,2
+2026-10,2202737,Coivaras,Entre Rios,-5
+2026-10,2202752,Colônia do Gurguéia,Chapada das Mangabeiras,-11
+2026-10,2202778,Colônia do Piauí,Vale do Canindé,-2
+2026-10,2202802,Conceição do Canindé,Vale do Canindé,0
+2026-10,2202851,Coronel José Dias,Serra da Capivara,3
+2026-10,2202901,Corrente,Chapada das Mangabeiras,5
+2026-10,2203008,Cristalândia do Piauí,Chapada das Mangabeiras,-1
+2026-10,2203107,Cristino Castro,Chapada das Mangabeiras,-22
+2026-10,2203206,Curimatá,Chapada das Mangabeiras,-11
+2026-10,2203230,Currais,Chapada das Mangabeiras,22
+2026-10,2203255,Curralinhos,Entre Rios,-1
+2026-10,2203271,Curral Novo do Piauí,Chapada Vale do Itaim,-2
+2026-10,2203305,Demerval Lobão,Entre Rios,8
+2026-10,2203354,Dirceu Arcoverde,Serra da Capivara,-2
+2026-10,2203404,Dom Expedito Lopes,Vale do Rio Guaribas,0
+2026-10,2203420,Domingos Mourão,Cocais,4
+2026-10,2203453,Dom Inocêncio,Serra da Capivara,7
+2026-10,2203503,Elesbão Veloso,Vale do Sambito,-18
+2026-10,2203602,Eliseu Martins,Chapada das Mangabeiras,-1
+2026-10,2203701,Esperantina,Cocais,24
+2026-10,2203750,Fartura do Piauí,Serra da Capivara,3
+2026-10,2203800,Flores do Piauí,Vale dos Rios Piauí e Itaueira,1
+2026-10,2203859,Floresta do Piauí,Vale do Canindé,0
+2026-10,2203909,Floriano,Vale dos Rios Piauí e Itaueira,-19
+2026-10,2204006,Francinópolis,Vale do Sambito,0
+2026-10,2204105,Francisco Ayres,Vale dos Rios Piauí e Itaueira,1
+2026-10,2204154,Francisco Macedo,Chapada Vale do Itaim,1
+2026-10,2204204,Francisco Santos,Vale do Rio Guaribas,2
+2026-10,2204303,Fronteiras,Vale do Rio Guaribas,3
+2026-10,2204352,Geminiano,Vale do Rio Guaribas,0
+2026-10,2204402,Gilbués,Chapada das Mangabeiras,1
+2026-10,2204501,Guadalupe,Tabuleiros do Alto Parnaíba,-15
+2026-10,2204550,Guaribas,Serra da Capivara,0
+2026-10,2204600,Hugo Napoleão,Entre Rios,0
+2026-10,2204659,Ilha Grande,Planície Litorânea,-7
+2026-10,2204709,Inhuma,Vale do Sambito,4
+2026-10,2204808,Ipiranga do Piauí,Vale do Sambito,3
+2026-10,2204907,Isaías Coelho,Vale do Canindé,-4
+2026-10,2205003,Itainópolis,Vale do Rio Guaribas,-8
+2026-10,2205102,Itaueira,Vale dos Rios Piauí e Itaueira,-19
+2026-10,2205151,Jacobina do Piauí,Chapada Vale do Itaim,3
+2026-10,2205201,Jaicós,Chapada Vale do Itaim,-4
+2026-10,2205250,Jardim do Mulato,Entre Rios,1
+2026-10,2205276,Jatobá do Piauí,Carnaubais,1
+2026-10,2205300,Jerumenha,Tabuleiros do Alto Parnaíba,1
+2026-10,2205359,João Costa,Serra da Capivara,0
+2026-10,2205409,Joaquim Pires,Cocais,0
+2026-10,2205458,Joca Marques,Cocais,0
+2026-10,2205508,José de Freitas,Entre Rios,36
+2026-10,2205516,Juazeiro do Piauí,Carnaubais,-1
+2026-10,2205524,Júlio Borges,Chapada das Mangabeiras,2
+2026-10,2205532,Jurema,Serra da Capivara,0
+2026-10,2205540,Lagoinha do Piauí,Entre Rios,2
+2026-10,2205557,Lagoa Alegre,Entre Rios,2
+2026-10,2205565,Lagoa do Barro do Piauí,Serra da Capivara,23
+2026-10,2205573,Lagoa de São Francisco,Cocais,0
+2026-10,2205581,Lagoa do Piauí,Entre Rios,24
+2026-10,2205599,Lagoa do Sítio,Vale do Sambito,-1
+2026-10,2205607,Landri Sales,Tabuleiros do Alto Parnaíba,1
+2026-10,2205706,Luís Correia,Planície Litorânea,19
+2026-10,2205805,Luzilândia,Cocais,-6
+2026-10,2205854,Madeiro,Cocais,0
+2026-10,2205904,Manoel Emídio,Chapada das Mangabeiras,2
+2026-10,2205953,Marcolândia,Chapada Vale do Itaim,1
+2026-10,2206001,Marcos Parente,Tabuleiros do Alto Parnaíba,2
+2026-10,2206050,Massapê do Piauí,Chapada Vale do Itaim,0
+2026-10,2206100,Matias Olímpio,Cocais,1
+2026-10,2206209,Miguel Alves,Entre Rios,1
+2026-10,2206308,Miguel Leão,Entre Rios,-5
+2026-10,2206357,Milton Brandão,Cocais,0
+2026-10,2206407,Monsenhor Gil,Entre Rios,-6
+2026-10,2206506,Monsenhor Hipólito,Vale do Rio Guaribas,1
+2026-10,2206605,Monte Alegre do Piauí,Chapada das Mangabeiras,32
+2026-10,2206654,Morro Cabeça no Tempo,Chapada das Mangabeiras,-25
+2026-10,2206670,Morro do Chapéu do Piauí,Cocais,1
+2026-10,2206696,Murici dos Portelas,Planície Litorânea,0
+2026-10,2206704,Nazaré do Piauí,Vale dos Rios Piauí e Itaueira,-15
+2026-10,2206720,Nazária,Entre Rios,0
+2026-10,2206753,Nossa Senhora de Nazaré,Carnaubais,4
+2026-10,2206803,Nossa Senhora dos Remédios,Cocais,2
+2026-10,2206902,Novo Oriente do Piauí,Vale do Sambito,-1
+2026-10,2206951,Novo Santo Antônio,Carnaubais,0
+2026-10,2207009,Oeiras,Vale do Canindé,-8
+2026-10,2207108,Olho D'Água do Piauí,Entre Rios,-2
+2026-10,2207207,Padre Marcos,Chapada Vale do Itaim,2
+2026-10,2207306,Paes Landim,Vale dos Rios Piauí e Itaueira,1
+2026-10,2207355,Pajeú do Piauí,Vale dos Rios Piauí e Itaueira,-28
+2026-10,2207405,Palmeira do Piauí,Chapada das Mangabeiras,13
+2026-10,2207504,Palmeirais,Entre Rios,-4
+2026-10,2207553,Paquetá,Vale do Rio Guaribas,0
+2026-10,2207603,Parnaguá,Chapada das Mangabeiras,-9
+2026-10,2207702,Parnaíba,Planície Litorânea,164
+2026-10,2207751,Passagem Franca do Piauí,Entre Rios,-2
+2026-10,2207777,Patos do Piauí,Chapada Vale do Itaim,-4
+2026-10,2207793,Pau D'Arco do Piauí,Entre Rios,1
+2026-10,2207801,Paulistana,Chapada Vale do Itaim,-16
+2026-10,2207850,Pavussu,Vale dos Rios Piauí e Itaueira,-2
+2026-10,2207900,Pedro II,Cocais,0
+2026-10,2207934,Pedro Laurentino,Vale dos Rios Piauí e Itaueira,0
+2026-10,2207959,Nova Santa Rita,Vale dos Rios Piauí e Itaueira,0
+2026-10,2208007,Picos,Vale do Rio Guaribas,-6
+2026-10,2208106,Pimenteiras,Vale do Sambito,1
+2026-10,2208205,Pio IX,Vale do Rio Guaribas,2
+2026-10,2208304,Piracuruca,Cocais,5
+2026-10,2208403,Piripiri,Cocais,-15
+2026-10,2208502,Porto,Cocais,-2
+2026-10,2208551,Porto Alegre do Piauí,Tabuleiros do Alto Parnaíba,-2
+2026-10,2208601,Prata do Piauí,Vale do Sambito,-1
+2026-10,2208650,Queimada Nova,Chapada Vale do Itaim,-4
+2026-10,2208700,Redenção do Gurguéia,Chapada das Mangabeiras,1
+2026-10,2208809,Regeneração,Entre Rios,12
+2026-10,2208858,Riacho Frio,Chapada das Mangabeiras,0
+2026-10,2208874,Ribeira do Piauí,Vale dos Rios Piauí e Itaueira,-2
+2026-10,2208908,Ribeiro Gonçalves,Tabuleiros do Alto Parnaíba,141
+2026-10,2209005,Rio Grande do Piauí,Vale dos Rios Piauí e Itaueira,4
+2026-10,2209104,Santa Cruz do Piauí,Vale do Canindé,-5
+2026-10,2209153,Santa Cruz dos Milagres,Vale do Sambito,-1
+2026-10,2209203,Santa Filomena,Chapada das Mangabeiras,166
+2026-10,2209302,Santa Luz,Chapada das Mangabeiras,2
+2026-10,2209351,Santana do Piauí,Vale do Rio Guaribas,0
+2026-10,2209377,Santa Rosa do Piauí,Vale do Canindé,0
+2026-10,2209401,Santo Antônio de Lisboa,Vale do Rio Guaribas,-2
+2026-10,2209450,Santo Antônio dos Milagres,Entre Rios,0
+2026-10,2209500,Santo Inácio do Piauí,Vale do Canindé,0
+2026-10,2209559,São Braz do Piauí,Serra da Capivara,1
+2026-10,2209609,São Félix do Piauí,Vale do Sambito,-6
+2026-10,2209658,São Francisco de Assis do Piauí,Vale do Canindé,-1
+2026-10,2209708,São Francisco do Piauí,Vale do Canindé,-5
+2026-10,2209757,São Gonçalo do Gurguéia,Chapada das Mangabeiras,-3
+2026-10,2209807,São Gonçalo do Piauí,Entre Rios,5
+2026-10,2209856,São João da Canabrava,Vale do Rio Guaribas,0
+2026-10,2209872,São João da Fronteira,Cocais,2
+2026-10,2209906,São João da Serra,Carnaubais,5
+2026-10,2209955,São João da Varjota,Vale do Canindé,0
+2026-10,2209971,São João do Arraial,Cocais,-1
+2026-10,2210003,São João do Piauí,Serra da Capivara,55
+2026-10,2210052,São José do Divino,Cocais,-2
+2026-10,2210102,São José do Peixe,Vale dos Rios Piauí e Itaueira,-16
+2026-10,2210201,São José do Piauí,Vale do Rio Guaribas,-1
+2026-10,2210300,São Julião,Vale do Rio Guaribas,-2
+2026-10,2210359,São Lourenço do Piauí,Serra da Capivara,4
+2026-10,2210375,São Luis do Piauí,Vale do Rio Guaribas,0
+2026-10,2210383,São Miguel da Baixa Grande,Vale do Sambito,0
+2026-10,2210391,São Miguel do Fidalgo,Vale dos Rios Piauí e Itaueira,0
+2026-10,2210409,São Miguel do Tapuio,Carnaubais,7
+2026-10,2210508,São Pedro do Piauí,Entre Rios,5
+2026-10,2210607,São Raimundo Nonato,Serra da Capivara,-5
+2026-10,2210623,Sebastião Barros,Chapada das Mangabeiras,-15
+2026-10,2210631,Sebastião Leal,Tabuleiros do Alto Parnaíba,-1
+2026-10,2210656,Sigefredo Pacheco,Carnaubais,1
+2026-10,2210706,Simões,Chapada Vale do Itaim,-11
+2026-10,2210805,Simplício Mendes,Vale do Canindé,3
+2026-10,2210904,Socorro do Piauí,Vale dos Rios Piauí e Itaueira,-2
+2026-10,2210938,Sussuapara,Vale do Rio Guaribas,-4
+2026-10,2210953,Tamboril do Piauí,Vale dos Rios Piauí e Itaueira,1
+2026-10,2210979,Tanque do Piauí,Vale do Canindé,-1
+2026-10,2211001,Teresina,Entre Rios,-274
+2026-10,2211100,União,Entre Rios,45
+2026-10,2211209,Uruçuí,Tabuleiros do Alto Parnaíba,59
+2026-10,2211308,Valença do Piauí,Vale do Sambito,17
+2026-10,2211357,Várzea Branca,Serra da Capivara,2
+2026-10,2211407,Várzea Grande,Vale do Sambito,-1
+2026-10,2211506,Vera Mendes,Vale do Rio Guaribas,0
+2026-10,2211605,Vila Nova do Piauí,Vale do Rio Guaribas,1
+2026-10,2211704,Wall Ferraz,Vale do Canindé,-3
