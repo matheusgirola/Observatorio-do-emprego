@@ -2,9 +2,9 @@
   "fonte": "Receita Federal — dados abertos do CNPJ, regra do painel Mapa de Empresas",
   "definicao": "abertos_mei: início de atividade no mês com opção pelo MEI até 31 dias depois; fechados_mei: baixados no mês que eram MEI na baixa; saldo = abertos - fechados",
   "uf": "PI",
-  "dump": "2026-11",
-  "data_foto": "2026-11-15",
-  "competencia_mais_recente": "2026-10",
-  "data_execucao": "2026-12-01T11:58:09-03:00",
-  "linhas": 46
+  "dump": "2026-12",
+  "data_foto": "2026-12-13",
+  "competencia_mais_recente": "2026-11",
+  "data_execucao": "2026-12-30T12:50:03-03:00",
+  "linhas": 47
 }

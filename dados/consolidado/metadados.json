@@ -1,7 +1,7 @@
 {
-  "data_consolidacao": "2026-12-01T11:58:09-03:00",
-  "competencia_caged": "2026-10",
-  "competencia_mei": "2026-10",
+  "data_consolidacao": "2026-12-30T12:50:04-03:00",
+  "competencia_caged": "2026-11",
+  "competencia_mei": "2026-11",
   "mei_congelado_ate": 2025,
   "componentes": [
     "caged",
@@ -11,24 +11,24 @@
   "fontes": {
     "caged": {
       "fonte": "Novo Caged — MTE (3-tabelas), séries com ajustes (tabelas 7.1 e 8.1)",
-      "arquivo_origem": "3-tabelas_Outubro de 2026.xlsx",
-      "competencia_mais_recente": "2026-10",
-      "data_execucao": "2026-12-01T11:57:46-03:00",
+      "arquivo_origem": "3-tabelas_Novembro de 2026.xlsx",
+      "competencia_mais_recente": "2026-11",
+      "data_execucao": "2026-12-30T12:49:04-03:00",
       "arquivos": {
         "caged_pi_mensal.csv": {
-          "linhas": 82,
+          "linhas": 83,
           "competencia_inicial": "2020-01",
-          "competencia_final": "2026-10"
+          "competencia_final": "2026-11"
         },
         "caged_municipios_mensal.csv": {
-          "linhas": 10304,
+          "linhas": 10528,
           "competencia_inicial": "2023-01",
-          "competencia_final": "2026-10"
+          "competencia_final": "2026-11"
         },
         "caged_comparativo_estoque.csv": {
-          "linhas": 141,
+          "linhas": 144,
           "competencia_inicial": "2022-12",
-          "competencia_final": "2026-10"
+          "competencia_final": "2026-11"
         }
       },
       "verificacoes": {
@@ -41,11 +41,11 @@
       "fonte": "Receita Federal — dados abertos do CNPJ, regra do painel Mapa de Empresas",
       "definicao": "abertos_mei: início de atividade no mês com opção pelo MEI até 31 dias depois; fechados_mei: baixados no mês que eram MEI na baixa; saldo = abertos - fechados",
       "uf": "PI",
-      "dump": "2026-11",
-      "data_foto": "2026-11-15",
-      "competencia_mais_recente": "2026-10",
-      "data_execucao": "2026-12-01T11:58:09-03:00",
-      "linhas": 46
+      "dump": "2026-12",
+      "data_foto": "2026-12-13",
+      "competencia_mais_recente": "2026-11",
+      "data_execucao": "2026-12-30T12:50:03-03:00",
+      "linhas": 47
     }
   },
   "avisos": []
